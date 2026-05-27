@@ -62,8 +62,9 @@ historical files as an audit trail.
 ### c. Concurrency:
 **Discuss how you would handle concurrent reads and writes, ensuring data consistency and performance.**
 To protect a system against overwrites we would require an idempotency key such as <metric_name>_<date> 
-and a versioning key such as sequence_number or version. This would permit the system to reject events for an entry
-that are older than a previously processed event.
+and a versioning key derived from the source workbook modified timestamp. Source files are archived using
+`energy_trends_quarterly_kt_YYYYMMDDTHHMMSSZ.xlsx`, which keeps versions orderable and auditable. This permits
+the system to reject source files for an entry that are older than a previously processed source version.
 
 For read performance, if eventual consistency is acceptable then read-replicas can be used.
 Primary db reads should be used where consistent/fresh reads are important.
@@ -72,7 +73,8 @@ Primary db reads should be used where consistent/fresh reads are important.
 ### d. Deduplication and Upserts:
 **Explain your approach to managing deduplication and upserts.**
 I mentioned this is **c**. An idempotency business key provides duplication protection.
-upserts are performed when a version is more recent than the current entry.
+upserts are performed when a source version is more recent than the current entry. Newer government releases can
+restate historical periods, so matched business keys are updated from the newer full workbook snapshot.
 
 ### e. Define Structure: 
 **The data schema should be structured in a way that is optimized for a table**
@@ -87,8 +89,13 @@ quarterly_kt_energy_trends
 - start_date: date
 - end_date: date
 - country: "iso-code"
-- updated_at: date-time
-- created_at: date-time
-- version: hex? to be defined from file versioning perhaps.
+- updated_at: date-time <set when the row is inserted or updated in the table>
+- created_at: date-time <set when the row is first inserted into the table>
+- version: str <source workbook modified timestamp in YYYYMMDDTHHMMSSZ format>
+- source_file: str <archived source workbook path>
 - id: <year>-<quater>-<metric_code>
 ```
+
+In this submission the local Delta table is stored at `db/quarterly_kt_energy_trends`.
+The table data itself is parquet, partitioned by `year`, with Delta transaction logs
+under `_delta_log`.

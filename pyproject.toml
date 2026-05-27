@@ -1,18 +1,27 @@
 [project]
 name = "petroineos"
 version = "0.1.0"
-description = ""
+description = "Pipeline for cleaning and storing quarterly UK energy trends data."
 authors = [
     {name = "mail@octavio.sh"}
 ]
+readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
     "pandas (==2.3.3)",
     "requests (==2.32.5)",
     "deltalake (==1.2.1)",
-    "pytest (<9)",
     "openpyxl (>=3.1.5,<4.0.0)",
     "pandera[pandas] (==0.26.1)",
+    "pyarrow (>=16)",
+]
+
+[project.scripts]
+petroineos = "petroineos.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest (<9)",
     "ruff (>=0.15.14,<0.16.0)",
 ]
 
