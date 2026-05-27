@@ -1,4 +1,21 @@
-"""Pipeline for the Petroineos data engineering challenge."""
+"""Pipeline for the Petroineos data engineering challenge.
+
+
+Functional Requirements:
+- Design a Delta or Iceberg table schema in table.md, including business usage assumptions, expected read/query patterns, write patterns, concurrency handling, deduplication/upsert approach, and an optimized table structure.
+- Build a data pipeline that loads the "Quarter" tab from the "Supply and use of crude oil, natural gas liquids, and feedstocks" Excel dataset.
+- Clean the loaded data into a consistent, well-structured DataFrame matching the schema defined in table.md.
+- Leave missing values blank.
+- Standardize dates as yyyy-MM-dd and timestamps as yyyy-MM-dd HH:mm:ss.
+- Retain the processing timestamp and original input filename in the output.
+- Optionally download the latest source file from the UK government website.
+- Validate the loaded file with checks for row-count threshold, missing-value threshold, and required key columns.
+- Save the cleaned DataFrame as a CSV following the Part A schema, and include an example cleaned CSV in the submission.
+- Allow input and output file locations to be provided as package parameters with sensible defaults.
+- Provide production-support logging for diagnosing pipeline issues.
+- Include source code, README run instructions, and a compilable/packageable solution submission.
+
+"""
 
 import logging
 import re
@@ -194,6 +211,11 @@ def parse_file_to_df(file_name: PathLike) -> pd.DataFrame:
 
 
 def _parse_quarter(value: object) -> tuple[int, int]:
+    """Parses the Quarter fields using regex.
+
+    <year> <quarter> -> int, int
+    1999 3rd quarter -> 1999, 3
+    """
     text = str(value).replace("\n", " ").strip()
     match = re.search(
         r"(?P<year>\d{4})\s+(?P<quarter>[1-4])(?:st|nd|rd|th)?\s+quarter",
@@ -243,17 +265,6 @@ def sanitise(df: pd.DataFrame) -> pd.DataFrame:
     clean_df["quarter"] = parsed_quarters.map(lambda item: item[1])
     clean_df["value"] = pd.to_numeric(clean_df["value"], errors="coerce")
 
-    clean_df = clean_df[
-        [
-            "source_metric_name",
-            "metric_name",
-            "metric_code",
-            "year",
-            "quarter",
-            "value",
-        ]
-    ]
-
     schema = pa.DataFrameSchema(
         {
             "source_metric_name": pa.Column(str, nullable=False),
@@ -281,7 +292,7 @@ def sanitise(df: pd.DataFrame) -> pd.DataFrame:
                 error="Expected less than 5% missing values in any column",
             ),
         ],
-        strict=True,
+        strict="filter",
         coerce=True,
     )
 
@@ -305,20 +316,19 @@ def augment(df: pd.DataFrame, processed_at: Optional[str] = None) -> pd.DataFram
         freq="Q",
     )
 
-    out = df.copy()
-    out["start_date"] = period.start_time.strftime("%Y-%m-%d")
-    out["end_date"] = period.end_time.strftime("%Y-%m-%d")
-    out["country"] = "gb"
-    out["version"] = version
-    out["source_file"] = source_file
-    out["created_at"] = processed_timestamp
-    out["updated_at"] = processed_timestamp
-    out["id"] = (
-        out["year"].astype(str)
+    df["start_date"] = period.start_time.strftime("%Y-%m-%d")
+    df["end_date"] = period.end_time.strftime("%Y-%m-%d")
+    df["country"] = "gb"
+    df["version"] = version
+    df["source_file"] = source_file
+    df["created_at"] = processed_timestamp
+    df["updated_at"] = processed_timestamp
+    df["id"] = (
+        df["year"].astype(str)
         + "-Q"
-        + out["quarter"].astype(str)
+        + df["quarter"].astype(str)
         + "-"
-        + out["metric_code"]
+        + df["metric_code"]
     )
 
     schema = pa.DataFrameSchema(
@@ -366,7 +376,7 @@ def augment(df: pd.DataFrame, processed_at: Optional[str] = None) -> pd.DataFram
         coerce=True,
     )
 
-    return schema.validate(out, lazy=True)[list(schema.columns)]
+    return schema.validate(df, lazy=True)[list(schema.columns)]
 
 
 def write_output_csv(df: pd.DataFrame, output_file: PathLike) -> Path:
