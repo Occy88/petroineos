@@ -1,0 +1,2053 @@
+,source_metric_name,metric_name,metric_code,year,quarter,value
+0,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,1999,1,34382.56
+1,Crude oil,crude_oil,gb.indigenous_production.crude_oil,1999,1,32030.9
+2,NGLs [note 3],ngls,gb.indigenous_production.ngls,1999,1,2351.66
+3,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,1999,1,0.0
+4,Imports [note 4],import,gb.import.total,1999,1,10086.68
+5,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,1999,1,8937.42
+6,Feedstocks,feedstocks,gb.import.feedstocks,1999,1,1149.26
+7,Exports [note 4],export,gb.export.total,1999,1,20743.41
+8,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,1999,1,19890.75
+9,Feedstocks,feedstocks,gb.export.feedstocks,1999,1,852.66
+10,Stock change [note 5],stock_change,gb.stock_change,1999,1,238.41
+11,Transfers [note 6],transfers,gb.transfers,1999,1,-369.87
+12,Total supply,total_supply,gb.total_supply,1999,1,23594.36
+13,Statistical difference [note 7],statistical_difference,gb.statistical_difference,1999,1,843.9
+14,Total demand,total_demand,gb.total_demand,1999,1,22750.47
+15,Transformation,transformation,gb.transformation.total,1999,1,22666.66
+16,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,1999,1,22666.66
+17,Energy industry use,energy_industry_use,gb.energy_industry_use.total,1999,1,83.81
+18,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,1999,1,83.81
+19,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,1999,2,33060.35
+20,Crude oil,crude_oil,gb.indigenous_production.crude_oil,1999,2,31037.14
+21,NGLs [note 3],ngls,gb.indigenous_production.ngls,1999,2,2023.21
+22,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,1999,2,0.0
+23,Imports [note 4],import,gb.import.total,1999,2,10889.88
+24,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,1999,2,9397.88
+25,Feedstocks,feedstocks,gb.import.feedstocks,1999,2,1492.01
+26,Exports [note 4],export,gb.export.total,1999,2,21341.24
+27,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,1999,2,20758.26
+28,Feedstocks,feedstocks,gb.export.feedstocks,1999,2,582.97
+29,Stock change [note 5],stock_change,gb.stock_change,1999,2,460.68
+30,Transfers [note 6],transfers,gb.transfers,1999,2,-472.96
+31,Total supply,total_supply,gb.total_supply,1999,2,22596.71
+32,Statistical difference [note 7],statistical_difference,gb.statistical_difference,1999,2,495.41
+33,Total demand,total_demand,gb.total_demand,1999,2,22101.3
+34,Transformation,transformation,gb.transformation.total,1999,2,22020.28
+35,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,1999,2,22020.28
+36,Energy industry use,energy_industry_use,gb.energy_industry_use.total,1999,2,81.02
+37,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,1999,2,81.02
+38,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,1999,3,34314.67
+39,Crude oil,crude_oil,gb.indigenous_production.crude_oil,1999,3,32261.61
+40,NGLs [note 3],ngls,gb.indigenous_production.ngls,1999,3,2053.06
+41,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,1999,3,0.0
+42,Imports [note 4],import,gb.import.total,1999,3,11828.64
+43,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,1999,3,10350.26
+44,Feedstocks,feedstocks,gb.import.feedstocks,1999,3,1478.38
+45,Exports [note 4],export,gb.export.total,1999,3,24225.48
+46,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,1999,3,23590.02
+47,Feedstocks,feedstocks,gb.export.feedstocks,1999,3,635.45
+48,Stock change [note 5],stock_change,gb.stock_change,1999,3,-427.93
+49,Transfers [note 6],transfers,gb.transfers,1999,3,-207.64
+50,Total supply,total_supply,gb.total_supply,1999,3,21282.27
+51,Statistical difference [note 7],statistical_difference,gb.statistical_difference,1999,3,-269.16
+52,Total demand,total_demand,gb.total_demand,1999,3,21551.43
+53,Transformation,transformation,gb.transformation.total,1999,3,21474.62
+54,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,1999,3,21474.62
+55,Energy industry use,energy_industry_use,gb.energy_industry_use.total,1999,3,76.81
+56,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,1999,3,76.81
+57,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,1999,4,35341.42
+58,Crude oil,crude_oil,gb.indigenous_production.crude_oil,1999,4,32932.35
+59,NGLs [note 3],ngls,gb.indigenous_production.ngls,1999,4,2409.07
+60,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,1999,4,0.0
+61,Imports [note 4],import,gb.import.total,1999,4,12063.8
+62,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,1999,4,10635.45
+63,Feedstocks,feedstocks,gb.import.feedstocks,1999,4,1428.35
+64,Exports [note 4],export,gb.export.total,1999,4,25486.88
+65,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,1999,4,24682.97
+66,Feedstocks,feedstocks,gb.export.feedstocks,1999,4,803.92
+67,Stock change [note 5],stock_change,gb.stock_change,1999,4,-468.72
+68,Transfers [note 6],transfers,gb.transfers,1999,4,-167.53
+69,Total supply,total_supply,gb.total_supply,1999,4,21282.08
+70,Statistical difference [note 7],statistical_difference,gb.statistical_difference,1999,4,-923.72
+71,Total demand,total_demand,gb.total_demand,1999,4,22205.8
+72,Transformation,transformation,gb.transformation.total,1999,4,22124.44
+73,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,1999,4,22124.44
+74,Energy industry use,energy_industry_use,gb.energy_industry_use.total,1999,4,81.36
+75,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,1999,4,81.36
+76,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2000,1,34217.37
+77,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2000,1,31815.8
+78,NGLs [note 3],ngls,gb.indigenous_production.ngls,2000,1,2401.57
+79,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2000,1,0.0
+80,Imports [note 4],import,gb.import.total,2000,1,13161.13
+81,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2000,1,11813.79
+82,Feedstocks,feedstocks,gb.import.feedstocks,2000,1,1347.34
+83,Exports [note 4],export,gb.export.total,2000,1,24609.94
+84,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2000,1,23952.26
+85,Feedstocks,feedstocks,gb.export.feedstocks,2000,1,657.68
+86,Stock change [note 5],stock_change,gb.stock_change,2000,1,5.83
+87,Transfers [note 6],transfers,gb.transfers,2000,1,-76.22
+88,Total supply,total_supply,gb.total_supply,2000,1,22698.17
+89,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2000,1,391.0
+90,Total demand,total_demand,gb.total_demand,2000,1,22307.17
+91,Transformation,transformation,gb.transformation.total,2000,1,22225.17
+92,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2000,1,22225.17
+93,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2000,1,82.0
+94,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2000,1,82.0
+95,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2000,2,30802.13
+96,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2000,2,28759.57
+97,NGLs [note 3],ngls,gb.indigenous_production.ngls,2000,2,2042.56
+98,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2000,2,0.0
+99,Imports [note 4],import,gb.import.total,2000,2,13623.23
+100,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2000,2,11981.42
+101,Feedstocks,feedstocks,gb.import.feedstocks,2000,2,1641.81
+102,Exports [note 4],export,gb.export.total,2000,2,23894.54
+103,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2000,2,23224.01
+104,Feedstocks,feedstocks,gb.export.feedstocks,2000,2,670.53
+105,Stock change [note 5],stock_change,gb.stock_change,2000,2,850.66
+106,Transfers [note 6],transfers,gb.transfers,2000,2,48.68
+107,Total supply,total_supply,gb.total_supply,2000,2,21430.16
+108,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2000,2,-167.68
+109,Total demand,total_demand,gb.total_demand,2000,2,21597.85
+110,Transformation,transformation,gb.transformation.total,2000,2,21522.85
+111,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2000,2,21522.85
+112,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2000,2,75.0
+113,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2000,2,75.0
+114,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2000,3,30427.07
+115,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2000,3,28539.06
+116,NGLs [note 3],ngls,gb.indigenous_production.ngls,2000,3,1888.01
+117,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2000,3,0.0
+118,Imports [note 4],import,gb.import.total,2000,3,14267.78
+119,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2000,3,12900.9
+120,Feedstocks,feedstocks,gb.import.feedstocks,2000,3,1366.89
+121,Exports [note 4],export,gb.export.total,2000,3,22303.95
+122,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2000,3,21607.51
+123,Feedstocks,feedstocks,gb.export.feedstocks,2000,3,696.45
+124,Stock change [note 5],stock_change,gb.stock_change,2000,3,-264.86
+125,Transfers [note 6],transfers,gb.transfers,2000,3,-26.36
+126,Total supply,total_supply,gb.total_supply,2000,3,22099.67
+127,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2000,3,186.46
+128,Total demand,total_demand,gb.total_demand,2000,3,21913.21
+129,Transformation,transformation,gb.transformation.total,2000,3,21845.21
+130,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2000,3,21845.21
+131,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2000,3,68.0
+132,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2000,3,68.0
+133,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2000,4,30798.43
+134,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2000,4,28768.06
+135,NGLs [note 3],ngls,gb.indigenous_production.ngls,2000,4,2030.37
+136,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2000,4,0.0
+137,Imports [note 4],import,gb.import.total,2000,4,13334.15
+138,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2000,4,12171.58
+139,Feedstocks,feedstocks,gb.import.feedstocks,2000,4,1162.57
+140,Exports [note 4],export,gb.export.total,2000,4,22108.75
+141,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2000,4,21297.59
+142,Feedstocks,feedstocks,gb.export.feedstocks,2000,4,811.16
+143,Stock change [note 5],stock_change,gb.stock_change,2000,4,506.39
+144,Transfers [note 6],transfers,gb.transfers,2000,4,163.49
+145,Total supply,total_supply,gb.total_supply,2000,4,22693.7
+146,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2000,4,204.67
+147,Total demand,total_demand,gb.total_demand,2000,4,22489.03
+148,Transformation,transformation,gb.transformation.total,2000,4,22420.03
+149,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2000,4,22420.03
+150,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2000,4,69.0
+151,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2000,4,69.0
+152,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2001,1,29196.34
+153,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2001,1,27027.79
+154,NGLs [note 3],ngls,gb.indigenous_production.ngls,2001,1,2168.55
+155,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2001,1,0.0
+156,Imports [note 4],import,gb.import.total,2001,1,12485.16
+157,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2001,1,11638.03
+158,Feedstocks,feedstocks,gb.import.feedstocks,2001,1,847.14
+159,Exports [note 4],export,gb.export.total,2001,1,20832.07
+160,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2001,1,20110.32
+161,Feedstocks,feedstocks,gb.export.feedstocks,2001,1,721.75
+162,Stock change [note 5],stock_change,gb.stock_change,2001,1,-628.05
+163,Transfers [note 6],transfers,gb.transfers,2001,1,655.33
+164,Total supply,total_supply,gb.total_supply,2001,1,20876.72
+165,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2001,1,199.8
+166,Total demand,total_demand,gb.total_demand,2001,1,20676.92
+167,Transformation,transformation,gb.transformation.total,2001,1,20676.92
+168,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2001,1,20676.92
+169,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2001,1,0.0
+170,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2001,1,0.0
+171,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2001,2,28340.07
+172,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2001,2,26324.55
+173,NGLs [note 3],ngls,gb.indigenous_production.ngls,2001,2,2015.53
+174,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2001,2,0.0
+175,Imports [note 4],import,gb.import.total,2001,2,11532.77
+176,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2001,2,10597.78
+177,Feedstocks,feedstocks,gb.import.feedstocks,2001,2,934.99
+178,Exports [note 4],export,gb.export.total,2001,2,22302.89
+179,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2001,2,21644.5
+180,Feedstocks,feedstocks,gb.export.feedstocks,2001,2,658.39
+181,Stock change [note 5],stock_change,gb.stock_change,2001,2,674.24
+182,Transfers [note 6],transfers,gb.transfers,2001,2,78.98
+183,Total supply,total_supply,gb.total_supply,2001,2,18323.17
+184,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2001,2,260.94
+185,Total demand,total_demand,gb.total_demand,2001,2,18062.23
+186,Transformation,transformation,gb.transformation.total,2001,2,18062.23
+187,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2001,2,18062.23
+188,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2001,2,0.0
+189,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2001,2,0.0
+190,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2001,3,28328.32
+191,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2001,3,26405.8
+192,NGLs [note 3],ngls,gb.indigenous_production.ngls,2001,3,1922.52
+193,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2001,3,0.0
+194,Imports [note 4],import,gb.import.total,2001,3,14419.66
+195,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2001,3,12922.38
+196,Feedstocks,feedstocks,gb.import.feedstocks,2001,3,1497.28
+197,Exports [note 4],export,gb.export.total,2001,3,20889.8
+198,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2001,3,20386.36
+199,Feedstocks,feedstocks,gb.export.feedstocks,2001,3,503.44
+200,Stock change [note 5],stock_change,gb.stock_change,2001,3,139.78
+201,Transfers [note 6],transfers,gb.transfers,2001,3,8.72
+202,Total supply,total_supply,gb.total_supply,2001,3,22006.67
+203,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2001,3,-66.95
+204,Total demand,total_demand,gb.total_demand,2001,3,22073.61
+205,Transformation,transformation,gb.transformation.total,2001,3,22073.61
+206,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2001,3,22073.61
+207,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2001,3,0.0
+208,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2001,3,0.0
+209,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2001,4,30813.65
+210,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2001,4,28628.42
+211,NGLs [note 3],ngls,gb.indigenous_production.ngls,2001,4,2185.23
+212,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2001,4,0.0
+213,Imports [note 4],import,gb.import.total,2001,4,15113.84
+214,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2001,4,13834.09
+215,Feedstocks,feedstocks,gb.import.feedstocks,2001,4,1279.76
+216,Exports [note 4],export,gb.export.total,2001,4,22904.98
+217,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2001,4,22299.56
+218,Feedstocks,feedstocks,gb.export.feedstocks,2001,4,605.42
+219,Stock change [note 5],stock_change,gb.stock_change,2001,4,-800.3
+220,Transfers [note 6],transfers,gb.transfers,2001,4,9.65
+221,Total supply,total_supply,gb.total_supply,2001,4,22231.87
+222,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2001,4,-298.2
+223,Total demand,total_demand,gb.total_demand,2001,4,22530.07
+224,Transformation,transformation,gb.transformation.total,2001,4,22530.07
+225,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2001,4,22530.07
+226,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2001,4,0.0
+227,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2001,4,0.0
+228,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2002,1,29652.43
+229,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2002,1,27460.58
+230,NGLs [note 3],ngls,gb.indigenous_production.ngls,2002,1,2191.85
+231,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2002,1,0.0
+232,Imports [note 4],import,gb.import.total,2002,1,13947.62
+233,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2002,1,13091.31
+234,Feedstocks,feedstocks,gb.import.feedstocks,2002,1,856.31
+235,Exports [note 4],export,gb.export.total,2002,1,22465.06
+236,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2002,1,22074.49
+237,Feedstocks,feedstocks,gb.export.feedstocks,2002,1,390.56
+238,Stock change [note 5],stock_change,gb.stock_change,2002,1,389.16
+239,Transfers [note 6],transfers,gb.transfers,2002,1,-427.3
+240,Total supply,total_supply,gb.total_supply,2002,1,21096.85
+241,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2002,1,-38.76
+242,Total demand,total_demand,gb.total_demand,2002,1,21135.61
+243,Transformation,transformation,gb.transformation.total,2002,1,21135.61
+244,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2002,1,21135.61
+245,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2002,1,0.0
+246,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2002,1,0.0
+247,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2002,2,29527.45
+248,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2002,2,27490.19
+249,NGLs [note 3],ngls,gb.indigenous_production.ngls,2002,2,2037.25
+250,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2002,2,0.0
+251,Imports [note 4],import,gb.import.total,2002,2,17235.98
+252,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2002,2,15936.11
+253,Feedstocks,feedstocks,gb.import.feedstocks,2002,2,1299.87
+254,Exports [note 4],export,gb.export.total,2002,2,24548.13
+255,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2002,2,23968.83
+256,Feedstocks,feedstocks,gb.export.feedstocks,2002,2,579.3
+257,Stock change [note 5],stock_change,gb.stock_change,2002,2,-744.24
+258,Transfers [note 6],transfers,gb.transfers,2002,2,-305.05
+259,Total supply,total_supply,gb.total_supply,2002,2,21166.01
+260,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2002,2,256.14
+261,Total demand,total_demand,gb.total_demand,2002,2,20909.86
+262,Transformation,transformation,gb.transformation.total,2002,2,20909.86
+263,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2002,2,20909.86
+264,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2002,2,0.0
+265,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2002,2,0.0
+266,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2002,3,26481.83
+267,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2002,3,24534.03
+268,NGLs [note 3],ngls,gb.indigenous_production.ngls,2002,3,1947.79
+269,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2002,3,0.0
+270,Imports [note 4],import,gb.import.total,2002,3,13317.76
+271,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2002,3,11743.78
+272,Feedstocks,feedstocks,gb.import.feedstocks,2002,3,1573.99
+273,Exports [note 4],export,gb.export.total,2002,3,18303.46
+274,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2002,3,17690.09
+275,Feedstocks,feedstocks,gb.export.feedstocks,2002,3,613.37
+276,Stock change [note 5],stock_change,gb.stock_change,2002,3,708.02
+277,Transfers [note 6],transfers,gb.transfers,2002,3,-453.17
+278,Total supply,total_supply,gb.total_supply,2002,3,21750.98
+279,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2002,3,-61.22
+280,Total demand,total_demand,gb.total_demand,2002,3,21812.2
+281,Transformation,transformation,gb.transformation.total,2002,3,21812.2
+282,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2002,3,21812.2
+283,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2002,3,0.0
+284,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2002,3,0.0
+285,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2002,4,30282.55
+286,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2002,4,27945.39
+287,NGLs [note 3],ngls,gb.indigenous_production.ngls,2002,4,2337.16
+288,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2002,4,0.0
+289,Imports [note 4],import,gb.import.total,2002,4,12466.56
+290,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2002,4,11270.34
+291,Feedstocks,feedstocks,gb.import.feedstocks,2002,4,1196.22
+292,Exports [note 4],export,gb.export.total,2002,4,21827.07
+293,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2002,4,21294.69
+294,Feedstocks,feedstocks,gb.export.feedstocks,2002,4,532.38
+295,Stock change [note 5],stock_change,gb.stock_change,2002,4,-210.33
+296,Transfers [note 6],transfers,gb.transfers,2002,4,-369.78
+297,Total supply,total_supply,gb.total_supply,2002,4,20341.92
+298,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2002,4,-584.31
+299,Total demand,total_demand,gb.total_demand,2002,4,20926.24
+300,Transformation,transformation,gb.transformation.total,2002,4,20926.24
+301,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2002,4,20926.24
+302,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2002,4,0.0
+303,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2002,4,0.0
+304,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2003,1,28679.69
+305,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2003,1,26339.36
+306,NGLs [note 3],ngls,gb.indigenous_production.ngls,2003,1,2340.33
+307,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2003,1,0.0
+308,Imports [note 4],import,gb.import.total,2003,1,13604.71
+309,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2003,1,12247.22
+310,Feedstocks,feedstocks,gb.import.feedstocks,2003,1,1357.49
+311,Exports [note 4],export,gb.export.total,2003,1,20280.84
+312,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2003,1,19719.96
+313,Feedstocks,feedstocks,gb.export.feedstocks,2003,1,560.88
+314,Stock change [note 5],stock_change,gb.stock_change,2003,1,-370.67
+315,Transfers [note 6],transfers,gb.transfers,2003,1,-307.76
+316,Total supply,total_supply,gb.total_supply,2003,1,21325.13
+317,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2003,1,-136.12
+318,Total demand,total_demand,gb.total_demand,2003,1,21461.25
+319,Transformation,transformation,gb.transformation.total,2003,1,21461.25
+320,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2003,1,21461.25
+321,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2003,1,0.0
+322,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2003,1,0.0
+323,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2003,2,26025.5
+324,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2003,2,23968.4
+325,NGLs [note 3],ngls,gb.indigenous_production.ngls,2003,2,2057.1
+326,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2003,2,0.0
+327,Imports [note 4],import,gb.import.total,2003,2,12997.09
+328,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2003,2,11393.84
+329,Feedstocks,feedstocks,gb.import.feedstocks,2003,2,1603.25
+330,Exports [note 4],export,gb.export.total,2003,2,17415.24
+331,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2003,2,16785.91
+332,Feedstocks,feedstocks,gb.export.feedstocks,2003,2,629.33
+333,Stock change [note 5],stock_change,gb.stock_change,2003,2,771.85
+334,Transfers [note 6],transfers,gb.transfers,2003,2,-322.44
+335,Total supply,total_supply,gb.total_supply,2003,2,22056.77
+336,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2003,2,324.75
+337,Total demand,total_demand,gb.total_demand,2003,2,21732.01
+338,Transformation,transformation,gb.transformation.total,2003,2,21732.01
+339,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2003,2,21732.01
+340,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2003,2,0.0
+341,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2003,2,0.0
+342,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2003,3,24957.81
+343,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2003,3,23103.24
+344,NGLs [note 3],ngls,gb.indigenous_production.ngls,2003,3,1854.57
+345,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2003,3,0.0
+346,Imports [note 4],import,gb.import.total,2003,3,14235.32
+347,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2003,3,12883.1
+348,Feedstocks,feedstocks,gb.import.feedstocks,2003,3,1352.22
+349,Exports [note 4],export,gb.export.total,2003,3,18839.42
+350,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2003,3,18151.69
+351,Feedstocks,feedstocks,gb.export.feedstocks,2003,3,687.73
+352,Stock change [note 5],stock_change,gb.stock_change,2003,3,358.14
+353,Transfers [note 6],transfers,gb.transfers,2003,3,-51.82
+354,Total supply,total_supply,gb.total_supply,2003,3,20660.02
+355,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2003,3,99.6
+356,Total demand,total_demand,gb.total_demand,2003,3,20560.42
+357,Transformation,transformation,gb.transformation.total,2003,3,20560.42
+358,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2003,3,20560.42
+359,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2003,3,0.0
+360,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2003,3,0.0
+361,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2003,4,26409.93
+362,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2003,4,24423.92
+363,NGLs [note 3],ngls,gb.indigenous_production.ngls,2003,4,1986.01
+364,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2003,4,0.0
+365,Imports [note 4],import,gb.import.total,2003,4,13340.21
+366,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2003,4,12064.76
+367,Feedstocks,feedstocks,gb.import.feedstocks,2003,4,1275.45
+368,Exports [note 4],export,gb.export.total,2003,4,18362.26
+369,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2003,4,17868.63
+370,Feedstocks,feedstocks,gb.export.feedstocks,2003,4,493.63
+371,Stock change [note 5],stock_change,gb.stock_change,2003,4,-290.11
+372,Transfers [note 6],transfers,gb.transfers,2003,4,-325.61
+373,Total supply,total_supply,gb.total_supply,2003,4,20772.16
+374,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2003,4,-59.17
+375,Total demand,total_demand,gb.total_demand,2003,4,20831.33
+376,Transformation,transformation,gb.transformation.total,2003,4,20831.33
+377,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2003,4,20831.33
+378,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2003,4,0.0
+379,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2003,4,0.0
+380,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2004,1,25434.13
+381,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2004,1,23314.6
+382,NGLs [note 3],ngls,gb.indigenous_production.ngls,2004,1,2119.53
+383,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2004,1,0.0
+384,Imports [note 4],import,gb.import.total,2004,1,14963.47
+385,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2004,1,13357.12
+386,Feedstocks,feedstocks,gb.import.feedstocks,2004,1,1606.35
+387,Exports [note 4],export,gb.export.total,2004,1,17758.24
+388,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2004,1,17373.73
+389,Feedstocks,feedstocks,gb.export.feedstocks,2004,1,384.51
+390,Stock change [note 5],stock_change,gb.stock_change,2004,1,-381.21
+391,Transfers [note 6],transfers,gb.transfers,2004,1,-984.33
+392,Total supply,total_supply,gb.total_supply,2004,1,21273.83
+393,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2004,1,-140.4
+394,Total demand,total_demand,gb.total_demand,2004,1,21414.23
+395,Transformation,transformation,gb.transformation.total,2004,1,21414.23
+396,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2004,1,21414.23
+397,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2004,1,0.0
+398,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2004,1,0.0
+399,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2004,2,24345.24
+400,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2004,2,22319.4
+401,NGLs [note 3],ngls,gb.indigenous_production.ngls,2004,2,2025.84
+402,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2004,2,0.0
+403,Imports [note 4],import,gb.import.total,2004,2,15665.53
+404,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2004,2,14064.01
+405,Feedstocks,feedstocks,gb.import.feedstocks,2004,2,1601.52
+406,Exports [note 4],export,gb.export.total,2004,2,16618.97
+407,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2004,2,16387.45
+408,Feedstocks,feedstocks,gb.export.feedstocks,2004,2,231.53
+409,Stock change [note 5],stock_change,gb.stock_change,2004,2,-335.41
+410,Transfers [note 6],transfers,gb.transfers,2004,2,-870.85
+411,Total supply,total_supply,gb.total_supply,2004,2,22185.54
+412,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2004,2,-31.04
+413,Total demand,total_demand,gb.total_demand,2004,2,22216.58
+414,Transformation,transformation,gb.transformation.total,2004,2,22216.58
+415,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2004,2,22216.58
+416,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2004,2,0.0
+417,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2004,2,0.0
+418,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2004,3,22078.37
+419,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2004,3,20375.6
+420,NGLs [note 3],ngls,gb.indigenous_production.ngls,2004,3,1702.77
+421,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2004,3,0.0
+422,Imports [note 4],import,gb.import.total,2004,3,16439.68
+423,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2004,3,14445.68
+424,Feedstocks,feedstocks,gb.import.feedstocks,2004,3,1994.0
+425,Exports [note 4],export,gb.export.total,2004,3,15075.18
+426,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2004,3,14793.61
+427,Feedstocks,feedstocks,gb.export.feedstocks,2004,3,281.57
+428,Stock change [note 5],stock_change,gb.stock_change,2004,3,254.59
+429,Transfers [note 6],transfers,gb.transfers,2004,3,-759.17
+430,Total supply,total_supply,gb.total_supply,2004,3,22938.29
+431,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2004,3,-67.43
+432,Total demand,total_demand,gb.total_demand,2004,3,23005.72
+433,Transformation,transformation,gb.transformation.total,2004,3,23005.72
+434,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2004,3,23005.72
+435,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2004,3,0.0
+436,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2004,3,0.0
+437,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2004,4,23516.04
+438,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2004,4,21506.6
+439,NGLs [note 3],ngls,gb.indigenous_production.ngls,2004,4,2009.44
+440,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2004,4,0.0
+441,Imports [note 4],import,gb.import.total,2004,4,15447.55
+442,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2004,4,13990.72
+443,Feedstocks,feedstocks,gb.import.feedstocks,2004,4,1456.84
+444,Exports [note 4],export,gb.export.total,2004,4,15051.62
+445,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2004,4,14858.07
+446,Feedstocks,feedstocks,gb.export.feedstocks,2004,4,193.56
+447,Stock change [note 5],stock_change,gb.stock_change,2004,4,328.76
+448,Transfers [note 6],transfers,gb.transfers,2004,4,-928.76
+449,Total supply,total_supply,gb.total_supply,2004,4,23311.98
+450,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2004,4,127.91
+451,Total demand,total_demand,gb.total_demand,2004,4,23184.06
+452,Transformation,transformation,gb.transformation.total,2004,4,23184.06
+453,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2004,4,23184.06
+454,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2004,4,0.0
+455,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2004,4,0.0
+456,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2005,1,22714.08
+457,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2005,1,20545.93
+458,NGLs [note 3],ngls,gb.indigenous_production.ngls,2005,1,2168.15
+459,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2005,1,0.0
+460,Imports [note 4],import,gb.import.total,2005,1,13693.84
+461,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2005,1,12468.67
+462,Feedstocks,feedstocks,gb.import.feedstocks,2005,1,1225.16
+463,Exports [note 4],export,gb.export.total,2005,1,14553.09
+464,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2005,1,14045.36
+465,Feedstocks,feedstocks,gb.export.feedstocks,2005,1,507.73
+466,Stock change [note 5],stock_change,gb.stock_change,2005,1,-329.36
+467,Transfers [note 6],transfers,gb.transfers,2005,1,-637.18
+468,Total supply,total_supply,gb.total_supply,2005,1,20888.28
+469,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2005,1,-90.0
+470,Total demand,total_demand,gb.total_demand,2005,1,20978.29
+471,Transformation,transformation,gb.transformation.total,2005,1,20978.29
+472,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2005,1,20978.29
+473,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2005,1,0.0
+474,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2005,1,0.0
+475,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2005,2,21989.98
+476,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2005,2,20071.16
+477,NGLs [note 3],ngls,gb.indigenous_production.ngls,2005,2,1918.81
+478,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2005,2,0.0
+479,Imports [note 4],import,gb.import.total,2005,2,15796.26
+480,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2005,2,13896.03
+481,Feedstocks,feedstocks,gb.import.feedstocks,2005,2,1900.23
+482,Exports [note 4],export,gb.export.total,2005,2,15342.83
+483,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2005,2,15036.48
+484,Feedstocks,feedstocks,gb.export.feedstocks,2005,2,306.35
+485,Stock change [note 5],stock_change,gb.stock_change,2005,2,-376.13
+486,Transfers [note 6],transfers,gb.transfers,2005,2,-866.16
+487,Total supply,total_supply,gb.total_supply,2005,2,21201.12
+488,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2005,2,202.92
+489,Total demand,total_demand,gb.total_demand,2005,2,20998.2
+490,Transformation,transformation,gb.transformation.total,2005,2,20998.2
+491,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2005,2,20998.2
+492,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2005,2,0.0
+493,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2005,2,0.0
+494,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2005,3,19307.51
+495,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2005,3,17662.68
+496,NGLs [note 3],ngls,gb.indigenous_production.ngls,2005,3,1644.83
+497,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2005,3,0.0
+498,Imports [note 4],import,gb.import.total,2005,3,15551.58
+499,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2005,3,13655.79
+500,Feedstocks,feedstocks,gb.import.feedstocks,2005,3,1895.79
+501,Exports [note 4],export,gb.export.total,2005,3,11405.72
+502,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2005,3,10901.45
+503,Feedstocks,feedstocks,gb.export.feedstocks,2005,3,504.27
+504,Stock change [note 5],stock_change,gb.stock_change,2005,3,-245.75
+505,Transfers [note 6],transfers,gb.transfers,2005,3,-584.26
+506,Total supply,total_supply,gb.total_supply,2005,3,22623.36
+507,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2005,3,12.45
+508,Total demand,total_demand,gb.total_demand,2005,3,22610.92
+509,Transformation,transformation,gb.transformation.total,2005,3,22610.92
+510,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2005,3,22610.92
+511,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2005,3,0.0
+512,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2005,3,0.0
+513,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2005,4,20709.57
+514,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2005,4,18898.74
+515,NGLs [note 3],ngls,gb.indigenous_production.ngls,2005,4,1810.83
+516,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2005,4,0.0
+517,Imports [note 4],import,gb.import.total,2005,4,13843.46
+518,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2005,4,12190.0
+519,Feedstocks,feedstocks,gb.import.feedstocks,2005,4,1653.46
+520,Exports [note 4],export,gb.export.total,2005,4,12797.08
+521,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2005,4,12123.62
+522,Feedstocks,feedstocks,gb.export.feedstocks,2005,4,673.46
+523,Stock change [note 5],stock_change,gb.stock_change,2005,4,566.66
+524,Transfers [note 6],transfers,gb.transfers,2005,4,-966.51
+525,Total supply,total_supply,gb.total_supply,2005,4,21356.1
+526,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2005,4,-190.76
+527,Total demand,total_demand,gb.total_demand,2005,4,21546.85
+528,Transformation,transformation,gb.transformation.total,2005,4,21546.85
+529,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2005,4,21546.85
+530,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2005,4,0.0
+531,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2005,4,0.0
+532,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2006,1,20878.21
+533,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2006,1,19027.86
+534,NGLs [note 3],ngls,gb.indigenous_production.ngls,2006,1,1850.36
+535,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2006,1,0.0
+536,Imports [note 4],import,gb.import.total,2006,1,14157.74
+537,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2006,1,12385.74
+538,Feedstocks,feedstocks,gb.import.feedstocks,2006,1,1772.0
+539,Exports [note 4],export,gb.export.total,2006,1,13835.97
+540,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2006,1,13259.96
+541,Feedstocks,feedstocks,gb.export.feedstocks,2006,1,576.01
+542,Stock change [note 5],stock_change,gb.stock_change,2006,1,-593.46
+543,Transfers [note 6],transfers,gb.transfers,2006,1,-577.08
+544,Total supply,total_supply,gb.total_supply,2006,1,20029.44
+545,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2006,1,-83.22
+546,Total demand,total_demand,gb.total_demand,2006,1,20112.67
+547,Transformation,transformation,gb.transformation.total,2006,1,20112.67
+548,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2006,1,20112.67
+549,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2006,1,0.0
+550,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2006,1,0.0
+551,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2006,2,19151.3
+552,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2006,2,17389.96
+553,NGLs [note 3],ngls,gb.indigenous_production.ngls,2006,2,1761.33
+554,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2006,2,0.0
+555,Imports [note 4],import,gb.import.total,2006,2,15490.02
+556,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2006,2,13336.78
+557,Feedstocks,feedstocks,gb.import.feedstocks,2006,2,2153.24
+558,Exports [note 4],export,gb.export.total,2006,2,13094.5
+559,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2006,2,12270.84
+560,Feedstocks,feedstocks,gb.export.feedstocks,2006,2,823.66
+561,Stock change [note 5],stock_change,gb.stock_change,2006,2,9.54
+562,Transfers [note 6],transfers,gb.transfers,2006,2,-649.4
+563,Total supply,total_supply,gb.total_supply,2006,2,20906.96
+564,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2006,2,-75.3
+565,Total demand,total_demand,gb.total_demand,2006,2,20982.26
+566,Transformation,transformation,gb.transformation.total,2006,2,20982.26
+567,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2006,2,20982.26
+568,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2006,2,0.0
+569,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2006,2,0.0
+570,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2006,3,17266.06
+571,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2006,3,15762.81
+572,NGLs [note 3],ngls,gb.indigenous_production.ngls,2006,3,1503.25
+573,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2006,3,0.0
+574,Imports [note 4],import,gb.import.total,2006,3,15413.99
+575,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2006,3,13656.53
+576,Feedstocks,feedstocks,gb.import.feedstocks,2006,3,1757.46
+577,Exports [note 4],export,gb.export.total,2006,3,11350.59
+578,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2006,3,10770.99
+579,Feedstocks,feedstocks,gb.export.feedstocks,2006,3,579.6
+580,Stock change [note 5],stock_change,gb.stock_change,2006,3,897.72
+581,Transfers [note 6],transfers,gb.transfers,2006,3,-571.66
+582,Total supply,total_supply,gb.total_supply,2006,3,21655.53
+583,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2006,3,41.14
+584,Total demand,total_demand,gb.total_demand,2006,3,21614.39
+585,Transformation,transformation,gb.transformation.total,2006,3,21614.39
+586,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2006,3,21614.39
+587,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2006,3,0.0
+588,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2006,3,0.0
+589,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2006,4,19282.27
+590,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2006,4,17484.01
+591,NGLs [note 3],ngls,gb.indigenous_production.ngls,2006,4,1798.26
+592,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2006,4,0.0
+593,Imports [note 4],import,gb.import.total,2006,4,14381.4
+594,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2006,4,12067.33
+595,Feedstocks,feedstocks,gb.import.feedstocks,2006,4,2314.08
+596,Exports [note 4],export,gb.export.total,2006,4,11913.57
+597,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2006,4,11249.65
+598,Feedstocks,feedstocks,gb.export.feedstocks,2006,4,663.92
+599,Stock change [note 5],stock_change,gb.stock_change,2006,4,-669.1
+600,Transfers [note 6],transfers,gb.transfers,2006,4,-542.76
+601,Total supply,total_supply,gb.total_supply,2006,4,20538.24
+602,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2006,4,34.44
+603,Total demand,total_demand,gb.total_demand,2006,4,20503.8
+604,Transformation,transformation,gb.transformation.total,2006,4,20503.8
+605,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2006,4,20503.8
+606,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2006,4,0.0
+607,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2006,4,0.0
+608,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2007,1,19967.65
+609,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2007,1,18177.59
+610,NGLs [note 3],ngls,gb.indigenous_production.ngls,2007,1,1790.06
+611,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2007,1,0.0
+612,Imports [note 4],import,gb.import.total,2007,1,12861.29
+613,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2007,1,11315.07
+614,Feedstocks,feedstocks,gb.import.feedstocks,2007,1,1546.22
+615,Exports [note 4],export,gb.export.total,2007,1,12254.08
+616,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2007,1,11469.77
+617,Feedstocks,feedstocks,gb.export.feedstocks,2007,1,784.31
+618,Stock change [note 5],stock_change,gb.stock_change,2007,1,-850.3
+619,Transfers [note 6],transfers,gb.transfers,2007,1,-645.43
+620,Total supply,total_supply,gb.total_supply,2007,1,19079.13
+621,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2007,1,-192.92
+622,Total demand,total_demand,gb.total_demand,2007,1,19272.05
+623,Transformation,transformation,gb.transformation.total,2007,1,19272.05
+624,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2007,1,19272.05
+625,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2007,1,0.0
+626,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2007,1,0.0
+627,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2007,2,19744.77
+628,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2007,2,18143.96
+629,NGLs [note 3],ngls,gb.indigenous_production.ngls,2007,2,1600.81
+630,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2007,2,0.0
+631,Imports [note 4],import,gb.import.total,2007,2,13635.38
+632,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2007,2,11465.43
+633,Feedstocks,feedstocks,gb.import.feedstocks,2007,2,2169.94
+634,Exports [note 4],export,gb.export.total,2007,2,12580.49
+635,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2007,2,11876.46
+636,Feedstocks,feedstocks,gb.export.feedstocks,2007,2,704.04
+637,Stock change [note 5],stock_change,gb.stock_change,2007,2,896.77
+638,Transfers [note 6],transfers,gb.transfers,2007,2,-548.48
+639,Total supply,total_supply,gb.total_supply,2007,2,21147.94
+640,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2007,2,41.61
+641,Total demand,total_demand,gb.total_demand,2007,2,21106.33
+642,Transformation,transformation,gb.transformation.total,2007,2,21106.33
+643,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2007,2,21106.33
+644,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2007,2,0.0
+645,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2007,2,0.0
+646,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2007,3,17398.73
+647,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2007,3,16217.29
+648,NGLs [note 3],ngls,gb.indigenous_production.ngls,2007,3,1181.45
+649,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2007,3,0.0
+650,Imports [note 4],import,gb.import.total,2007,3,16288.33
+651,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2007,3,14161.54
+652,Feedstocks,feedstocks,gb.import.feedstocks,2007,3,2126.78
+653,Exports [note 4],export,gb.export.total,2007,3,12698.73
+654,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2007,3,11919.8
+655,Feedstocks,feedstocks,gb.export.feedstocks,2007,3,778.94
+656,Stock change [note 5],stock_change,gb.stock_change,2007,3,777.42
+657,Transfers [note 6],transfers,gb.transfers,2007,3,-543.48
+658,Total supply,total_supply,gb.total_supply,2007,3,21222.27
+659,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2007,3,180.32
+660,Total demand,total_demand,gb.total_demand,2007,3,21041.95
+661,Transformation,transformation,gb.transformation.total,2007,3,21041.95
+662,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2007,3,21041.95
+663,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2007,3,0.0
+664,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2007,3,0.0
+665,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2007,4,19463.94
+666,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2007,4,17818.19
+667,NGLs [note 3],ngls,gb.indigenous_production.ngls,2007,4,1645.75
+668,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2007,4,0.0
+669,Imports [note 4],import,gb.import.total,2007,4,14571.74
+670,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2007,4,13208.55
+671,Feedstocks,feedstocks,gb.import.feedstocks,2007,4,1363.19
+672,Exports [note 4],export,gb.export.total,2007,4,13466.06
+673,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2007,4,12446.62
+674,Feedstocks,feedstocks,gb.export.feedstocks,2007,4,1019.44
+675,Stock change [note 5],stock_change,gb.stock_change,2007,4,-39.97
+676,Transfers [note 6],transfers,gb.transfers,2007,4,-469.8
+677,Total supply,total_supply,gb.total_supply,2007,4,20059.85
+678,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2007,4,2.96
+679,Total demand,total_demand,gb.total_demand,2007,4,20056.89
+680,Transformation,transformation,gb.transformation.total,2007,4,20056.89
+681,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2007,4,20056.89
+682,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2007,4,0.0
+683,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2007,4,0.0
+684,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2008,1,18794.86
+685,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2008,1,16978.67
+686,NGLs [note 3],ngls,gb.indigenous_production.ngls,2008,1,1816.19
+687,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2008,1,0.0
+688,Imports [note 4],import,gb.import.total,2008,1,14074.2
+689,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2008,1,11868.76
+690,Feedstocks,feedstocks,gb.import.feedstocks,2008,1,2205.44
+691,Exports [note 4],export,gb.export.total,2008,1,12258.07
+692,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2008,1,11402.23
+693,Feedstocks,feedstocks,gb.export.feedstocks,2008,1,855.83
+694,Stock change [note 5],stock_change,gb.stock_change,2008,1,-599.37
+695,Transfers [note 6],transfers,gb.transfers,2008,1,-821.8
+696,Total supply,total_supply,gb.total_supply,2008,1,19189.82
+697,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2008,1,-321.65
+698,Total demand,total_demand,gb.total_demand,2008,1,19511.47
+699,Transformation,transformation,gb.transformation.total,2008,1,19511.47
+700,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2008,1,19511.47
+701,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2008,1,0.0
+702,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2008,1,0.0
+703,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2008,2,18615.57
+704,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2008,2,16970.26
+705,NGLs [note 3],ngls,gb.indigenous_production.ngls,2008,2,1645.32
+706,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2008,2,0.0
+707,Imports [note 4],import,gb.import.total,2008,2,15615.04
+708,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2008,2,13539.34
+709,Feedstocks,feedstocks,gb.import.feedstocks,2008,2,2075.7
+710,Exports [note 4],export,gb.export.total,2008,2,12343.31
+711,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2008,2,11502.0
+712,Feedstocks,feedstocks,gb.export.feedstocks,2008,2,841.31
+713,Stock change [note 5],stock_change,gb.stock_change,2008,2,-106.68
+714,Transfers [note 6],transfers,gb.transfers,2008,2,-824.53
+715,Total supply,total_supply,gb.total_supply,2008,2,20956.1
+716,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2008,2,223.78
+717,Total demand,total_demand,gb.total_demand,2008,2,20732.31
+718,Transformation,transformation,gb.transformation.total,2008,2,20732.31
+719,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2008,2,20732.31
+720,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2008,2,0.0
+721,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2008,2,0.0
+722,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2008,3,16299.55
+723,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2008,3,15049.23
+724,NGLs [note 3],ngls,gb.indigenous_production.ngls,2008,3,1250.32
+725,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2008,3,0.0
+726,Imports [note 4],import,gb.import.total,2008,3,16002.17
+727,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2008,3,14033.99
+728,Feedstocks,feedstocks,gb.import.feedstocks,2008,3,1968.18
+729,Exports [note 4],export,gb.export.total,2008,3,11181.22
+730,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2008,3,10058.33
+731,Feedstocks,feedstocks,gb.export.feedstocks,2008,3,1122.9
+732,Stock change [note 5],stock_change,gb.stock_change,2008,3,612.77
+733,Transfers [note 6],transfers,gb.transfers,2008,3,-573.26
+734,Total supply,total_supply,gb.total_supply,2008,3,21160.0
+735,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2008,3,260.62
+736,Total demand,total_demand,gb.total_demand,2008,3,20899.38
+737,Transformation,transformation,gb.transformation.total,2008,3,20899.38
+738,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2008,3,20899.38
+739,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2008,3,0.0
+740,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2008,3,0.0
+741,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2008,4,18078.86
+742,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2008,4,16498.6
+743,NGLs [note 3],ngls,gb.indigenous_production.ngls,2008,4,1580.25
+744,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2008,4,0.0
+745,Imports [note 4],import,gb.import.total,2008,4,14643.46
+746,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2008,4,12966.83
+747,Feedstocks,feedstocks,gb.import.feedstocks,2008,4,1676.62
+748,Exports [note 4],export,gb.export.total,2008,4,12452.76
+749,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2008,4,11414.86
+750,Feedstocks,feedstocks,gb.export.feedstocks,2008,4,1037.91
+751,Stock change [note 5],stock_change,gb.stock_change,2008,4,156.34
+752,Transfers [note 6],transfers,gb.transfers,2008,4,-537.94
+753,Total supply,total_supply,gb.total_supply,2008,4,19887.95
+754,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2008,4,-2.49
+755,Total demand,total_demand,gb.total_demand,2008,4,19890.43
+756,Transformation,transformation,gb.transformation.total,2008,4,19890.43
+757,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2008,4,19890.43
+758,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2008,4,0.0
+759,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2008,4,0.0
+760,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2009,1,18267.73
+761,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2009,1,16757.58
+762,NGLs [note 3],ngls,gb.indigenous_production.ngls,2009,1,1510.16
+763,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2009,1,0.0
+764,Imports [note 4],import,gb.import.total,2009,1,13303.79
+765,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2009,1,11557.27
+766,Feedstocks,feedstocks,gb.import.feedstocks,2009,1,1746.52
+767,Exports [note 4],export,gb.export.total,2009,1,11173.68
+768,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2009,1,10437.23
+769,Feedstocks,feedstocks,gb.export.feedstocks,2009,1,736.45
+770,Stock change [note 5],stock_change,gb.stock_change,2009,1,-165.62
+771,Transfers [note 6],transfers,gb.transfers,2009,1,-623.64
+772,Total supply,total_supply,gb.total_supply,2009,1,19608.58
+773,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2009,1,-112.85
+774,Total demand,total_demand,gb.total_demand,2009,1,19721.43
+775,Transformation,transformation,gb.transformation.total,2009,1,19721.43
+776,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2009,1,19721.43
+777,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2009,1,0.0
+778,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2009,1,0.0
+779,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2009,2,17976.12
+780,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2009,2,16502.33
+781,NGLs [note 3],ngls,gb.indigenous_production.ngls,2009,2,1473.79
+782,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2009,2,0.0
+783,Imports [note 4],import,gb.import.total,2009,2,13486.32
+784,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2009,2,11811.48
+785,Feedstocks,feedstocks,gb.import.feedstocks,2009,2,1674.84
+786,Exports [note 4],export,gb.export.total,2009,2,12611.71
+787,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2009,2,12014.53
+788,Feedstocks,feedstocks,gb.export.feedstocks,2009,2,597.18
+789,Stock change [note 5],stock_change,gb.stock_change,2009,2,478.44
+790,Transfers [note 6],transfers,gb.transfers,2009,2,-818.26
+791,Total supply,total_supply,gb.total_supply,2009,2,18510.91
+792,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2009,2,184.82
+793,Total demand,total_demand,gb.total_demand,2009,2,18326.09
+794,Transformation,transformation,gb.transformation.total,2009,2,18326.09
+795,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2009,2,18326.09
+796,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2009,2,0.0
+797,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2009,2,0.0
+798,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2009,3,14936.37
+799,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2009,3,13869.81
+800,NGLs [note 3],ngls,gb.indigenous_production.ngls,2009,3,1066.56
+801,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2009,3,0.0
+802,Imports [note 4],import,gb.import.total,2009,3,14630.91
+803,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2009,3,12674.32
+804,Feedstocks,feedstocks,gb.import.feedstocks,2009,3,1956.59
+805,Exports [note 4],export,gb.export.total,2009,3,9824.91
+806,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2009,3,8723.09
+807,Feedstocks,feedstocks,gb.export.feedstocks,2009,3,1101.82
+808,Stock change [note 5],stock_change,gb.stock_change,2009,3,31.21
+809,Transfers [note 6],transfers,gb.transfers,2009,3,-636.46
+810,Total supply,total_supply,gb.total_supply,2009,3,19137.12
+811,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2009,3,-95.25
+812,Total demand,total_demand,gb.total_demand,2009,3,19232.37
+813,Transformation,transformation,gb.transformation.total,2009,3,19232.37
+814,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2009,3,19232.37
+815,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2009,3,0.0
+816,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2009,3,0.0
+817,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2009,4,17018.32
+818,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2009,4,15690.34
+819,NGLs [note 3],ngls,gb.indigenous_production.ngls,2009,4,1327.98
+820,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2009,4,0.0
+821,Imports [note 4],import,gb.import.total,2009,4,13581.25
+822,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2009,4,12188.33
+823,Feedstocks,feedstocks,gb.import.feedstocks,2009,4,1392.92
+824,Exports [note 4],export,gb.export.total,2009,4,11740.44
+825,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2009,4,10534.81
+826,Feedstocks,feedstocks,gb.export.feedstocks,2009,4,1205.63
+827,Stock change [note 5],stock_change,gb.stock_change,2009,4,201.31
+828,Transfers [note 6],transfers,gb.transfers,2009,4,-631.62
+829,Total supply,total_supply,gb.total_supply,2009,4,18428.82
+830,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2009,4,158.15
+831,Total demand,total_demand,gb.total_demand,2009,4,18270.67
+832,Transformation,transformation,gb.transformation.total,2009,4,18270.67
+833,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2009,4,18270.67
+834,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2009,4,0.0
+835,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2009,4,0.0
+836,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2010,1,17197.33
+837,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2010,1,15815.98
+838,NGLs [note 3],ngls,gb.indigenous_production.ngls,2010,1,1381.35
+839,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2010,1,0.0
+840,Imports [note 4],import,gb.import.total,2010,1,12555.09
+841,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2010,1,11192.18
+842,Feedstocks,feedstocks,gb.import.feedstocks,2010,1,1362.91
+843,Exports [note 4],export,gb.export.total,2010,1,11448.98
+844,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2010,1,10749.41
+845,Feedstocks,feedstocks,gb.export.feedstocks,2010,1,699.58
+846,Stock change [note 5],stock_change,gb.stock_change,2010,1,-95.45
+847,Transfers [note 6],transfers,gb.transfers,2010,1,-568.83
+848,Total supply,total_supply,gb.total_supply,2010,1,17639.15
+849,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2010,1,68.57
+850,Total demand,total_demand,gb.total_demand,2010,1,17570.58
+851,Transformation,transformation,gb.transformation.total,2010,1,17570.58
+852,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2010,1,17570.58
+853,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2010,1,0.0
+854,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2010,1,0.0
+855,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2010,2,15984.51
+856,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2010,2,14677.13
+857,NGLs [note 3],ngls,gb.indigenous_production.ngls,2010,2,1307.38
+858,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2010,2,0.0
+859,Imports [note 4],import,gb.import.total,2010,2,14734.4
+860,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2010,2,13086.98
+861,Feedstocks,feedstocks,gb.import.feedstocks,2010,2,1647.42
+862,Exports [note 4],export,gb.export.total,2010,2,11133.12
+863,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2010,2,10310.06
+864,Feedstocks,feedstocks,gb.export.feedstocks,2010,2,823.06
+865,Stock change [note 5],stock_change,gb.stock_change,2010,2,-553.42
+866,Transfers [note 6],transfers,gb.transfers,2010,2,-713.37
+867,Total supply,total_supply,gb.total_supply,2010,2,18319.0
+868,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2010,2,-37.96
+869,Total demand,total_demand,gb.total_demand,2010,2,18356.95
+870,Transformation,transformation,gb.transformation.total,2010,2,18356.95
+871,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2010,2,18356.95
+872,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2010,2,0.0
+873,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2010,2,0.0
+874,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2010,3,14184.81
+875,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2010,3,13106.1
+876,NGLs [note 3],ngls,gb.indigenous_production.ngls,2010,3,1078.71
+877,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2010,3,0.0
+878,Imports [note 4],import,gb.import.total,2010,3,13659.78
+879,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2010,3,12047.38
+880,Feedstocks,feedstocks,gb.import.feedstocks,2010,3,1612.41
+881,Exports [note 4],export,gb.export.total,2010,3,8708.25
+882,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2010,3,8005.57
+883,Feedstocks,feedstocks,gb.export.feedstocks,2010,3,702.68
+884,Stock change [note 5],stock_change,gb.stock_change,2010,3,184.01
+885,Transfers [note 6],transfers,gb.transfers,2010,3,-531.05
+886,Total supply,total_supply,gb.total_supply,2010,3,18789.3
+887,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2010,3,-101.65
+888,Total demand,total_demand,gb.total_demand,2010,3,18890.95
+889,Transformation,transformation,gb.transformation.total,2010,3,18890.95
+890,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2010,3,18890.95
+891,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2010,3,0.0
+892,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2010,3,0.0
+893,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2010,4,15594.96
+894,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2010,4,14447.39
+895,NGLs [note 3],ngls,gb.indigenous_production.ngls,2010,4,1147.57
+896,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2010,4,0.0
+897,Imports [note 4],import,gb.import.total,2010,4,14114.73
+898,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2010,4,12104.31
+899,Feedstocks,feedstocks,gb.import.feedstocks,2010,4,2010.43
+900,Exports [note 4],export,gb.export.total,2010,4,10773.8
+901,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2010,4,10042.11
+902,Feedstocks,feedstocks,gb.export.feedstocks,2010,4,731.69
+903,Stock change [note 5],stock_change,gb.stock_change,2010,4,425.85
+904,Transfers [note 6],transfers,gb.transfers,2010,4,-556.41
+905,Total supply,total_supply,gb.total_supply,2010,4,18805.34
+906,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2010,4,80.98
+907,Total demand,total_demand,gb.total_demand,2010,4,18724.36
+908,Transformation,transformation,gb.transformation.total,2010,4,18724.36
+909,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2010,4,18724.36
+910,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2010,4,0.0
+911,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2010,4,0.0
+912,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2011,1,14484.67
+913,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2011,1,13503.76
+914,NGLs [note 3],ngls,gb.indigenous_production.ngls,2011,1,980.91
+915,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2011,1,0.0
+916,Imports [note 4],import,gb.import.total,2011,1,14088.54
+917,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2011,1,12110.47
+918,Feedstocks,feedstocks,gb.import.feedstocks,2011,1,1978.07
+919,Exports [note 4],export,gb.export.total,2011,1,9239.46
+920,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2011,1,8276.96
+921,Feedstocks,feedstocks,gb.export.feedstocks,2011,1,962.51
+922,Stock change [note 5],stock_change,gb.stock_change,2011,1,-653.75
+923,Transfers [note 6],transfers,gb.transfers,2011,1,-567.47
+924,Total supply,total_supply,gb.total_supply,2011,1,18112.53
+925,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2011,1,-93.5
+926,Total demand,total_demand,gb.total_demand,2011,1,18206.03
+927,Transformation,transformation,gb.transformation.total,2011,1,18206.03
+928,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2011,1,18206.03
+929,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2011,1,0.0
+930,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2011,1,0.0
+931,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2011,2,13422.62
+932,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2011,2,12527.59
+933,NGLs [note 3],ngls,gb.indigenous_production.ngls,2011,2,895.03
+934,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2011,2,0.0
+935,Imports [note 4],import,gb.import.total,2011,2,13887.91
+936,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2011,2,12195.84
+937,Feedstocks,feedstocks,gb.import.feedstocks,2011,2,1692.07
+938,Exports [note 4],export,gb.export.total,2011,2,8279.08
+939,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2011,2,7335.91
+940,Feedstocks,feedstocks,gb.export.feedstocks,2011,2,943.17
+941,Stock change [note 5],stock_change,gb.stock_change,2011,2,814.59
+942,Transfers [note 6],transfers,gb.transfers,2011,2,-615.98
+943,Total supply,total_supply,gb.total_supply,2011,2,19230.05
+944,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2011,2,-71.53
+945,Total demand,total_demand,gb.total_demand,2011,2,19301.58
+946,Transformation,transformation,gb.transformation.total,2011,2,19301.58
+947,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2011,2,19301.58
+948,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2011,2,0.0
+949,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2011,2,0.0
+950,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2011,3,11116.55
+951,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2011,3,10444.87
+952,NGLs [note 3],ngls,gb.indigenous_production.ngls,2011,3,671.68
+953,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2011,3,0.0
+954,Imports [note 4],import,gb.import.total,2011,3,15296.26
+955,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2011,3,13298.01
+956,Feedstocks,feedstocks,gb.import.feedstocks,2011,3,1998.26
+957,Exports [note 4],export,gb.export.total,2011,3,7039.58
+958,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2011,3,5968.44
+959,Feedstocks,feedstocks,gb.export.feedstocks,2011,3,1071.13
+960,Stock change [note 5],stock_change,gb.stock_change,2011,3,364.7
+961,Transfers [note 6],transfers,gb.transfers,2011,3,-566.4
+962,Total supply,total_supply,gb.total_supply,2011,3,19171.54
+963,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2011,3,-225.38
+964,Total demand,total_demand,gb.total_demand,2011,3,19396.92
+965,Transformation,transformation,gb.transformation.total,2011,3,19396.92
+966,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2011,3,19396.92
+967,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2011,3,0.0
+968,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2011,3,0.0
+969,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2011,4,12948.59
+970,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2011,4,12094.85
+971,NGLs [note 3],ngls,gb.indigenous_production.ngls,2011,4,853.74
+972,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2011,4,0.0
+973,Imports [note 4],import,gb.import.total,2011,4,14819.59
+974,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2011,4,13349.36
+975,Feedstocks,feedstocks,gb.import.feedstocks,2011,4,1470.23
+976,Exports [note 4],export,gb.export.total,2011,4,9066.56
+977,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2011,4,8135.08
+978,Feedstocks,feedstocks,gb.export.feedstocks,2011,4,931.48
+979,Stock change [note 5],stock_change,gb.stock_change,2011,4,85.13
+980,Transfers [note 6],transfers,gb.transfers,2011,4,-485.46
+981,Total supply,total_supply,gb.total_supply,2011,4,18301.28
+982,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2011,4,125.54
+983,Total demand,total_demand,gb.total_demand,2011,4,18175.74
+984,Transformation,transformation,gb.transformation.total,2011,4,18175.74
+985,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2011,4,18175.74
+986,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2011,4,0.0
+987,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2011,4,0.0
+988,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2012,1,12603.85
+989,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2012,1,11763.83
+990,NGLs [note 3],ngls,gb.indigenous_production.ngls,2012,1,840.03
+991,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2012,1,0.0
+992,Imports [note 4],import,gb.import.total,2012,1,15574.9
+993,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2012,1,14089.86
+994,Feedstocks,feedstocks,gb.import.feedstocks,2012,1,1485.04
+995,Exports [note 4],export,gb.export.total,2012,1,7926.96
+996,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2012,1,7595.11
+997,Feedstocks,feedstocks,gb.export.feedstocks,2012,1,331.85
+998,Stock change [note 5],stock_change,gb.stock_change,2012,1,-196.83
+999,Transfers [note 6],transfers,gb.transfers,2012,1,-637.78
+1000,Total supply,total_supply,gb.total_supply,2012,1,19417.18
+1001,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2012,1,-35.12
+1002,Total demand,total_demand,gb.total_demand,2012,1,19452.3
+1003,Transformation,transformation,gb.transformation.total,2012,1,19452.3
+1004,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2012,1,19452.3
+1005,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2012,1,0.0
+1006,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2012,1,0.0
+1007,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2012,2,11811.68
+1008,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2012,2,11111.0
+1009,NGLs [note 3],ngls,gb.indigenous_production.ngls,2012,2,700.68
+1010,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2012,2,0.0
+1011,Imports [note 4],import,gb.import.total,2012,2,16203.91
+1012,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2012,2,14629.47
+1013,Feedstocks,feedstocks,gb.import.feedstocks,2012,2,1574.44
+1014,Exports [note 4],export,gb.export.total,2012,2,7976.63
+1015,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2012,2,7739.52
+1016,Feedstocks,feedstocks,gb.export.feedstocks,2012,2,237.11
+1017,Stock change [note 5],stock_change,gb.stock_change,2012,2,-223.07
+1018,Transfers [note 6],transfers,gb.transfers,2012,2,-580.42
+1019,Total supply,total_supply,gb.total_supply,2012,2,19235.47
+1020,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2012,2,96.72
+1021,Total demand,total_demand,gb.total_demand,2012,2,19138.75
+1022,Transformation,transformation,gb.transformation.total,2012,2,19138.75
+1023,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2012,2,19138.75
+1024,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2012,2,0.0
+1025,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2012,2,0.0
+1026,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2012,3,9751.07
+1027,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2012,3,9361.18
+1028,NGLs [note 3],ngls,gb.indigenous_production.ngls,2012,3,389.89
+1029,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2012,3,0.0
+1030,Imports [note 4],import,gb.import.total,2012,3,15078.08
+1031,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2012,3,13822.64
+1032,Feedstocks,feedstocks,gb.import.feedstocks,2012,3,1255.43
+1033,Exports [note 4],export,gb.export.total,2012,3,7135.95
+1034,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2012,3,6792.28
+1035,Feedstocks,feedstocks,gb.export.feedstocks,2012,3,343.67
+1036,Stock change [note 5],stock_change,gb.stock_change,2012,3,673.06
+1037,Transfers [note 6],transfers,gb.transfers,2012,3,-277.65
+1038,Total supply,total_supply,gb.total_supply,2012,3,18088.61
+1039,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2012,3,-104.87
+1040,Total demand,total_demand,gb.total_demand,2012,3,18193.48
+1041,Transformation,transformation,gb.transformation.total,2012,3,18193.48
+1042,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2012,3,18193.48
+1043,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2012,3,0.0
+1044,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2012,3,0.0
+1045,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2012,4,10394.2
+1046,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2012,4,9816.39
+1047,NGLs [note 3],ngls,gb.indigenous_production.ngls,2012,4,577.82
+1048,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2012,4,0.0
+1049,Imports [note 4],import,gb.import.total,2012,4,13618.82
+1050,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2012,4,12798.3
+1051,Feedstocks,feedstocks,gb.import.feedstocks,2012,4,820.52
+1052,Exports [note 4],export,gb.export.total,2012,4,7906.69
+1053,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2012,4,7699.4
+1054,Feedstocks,feedstocks,gb.export.feedstocks,2012,4,207.29
+1055,Stock change [note 5],stock_change,gb.stock_change,2012,4,-739.55
+1056,Transfers [note 6],transfers,gb.transfers,2012,4,-366.63
+1057,Total supply,total_supply,gb.total_supply,2012,4,15000.16
+1058,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2012,4,-54.42
+1059,Total demand,total_demand,gb.total_demand,2012,4,15054.59
+1060,Transformation,transformation,gb.transformation.total,2012,4,15054.59
+1061,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2012,4,15054.59
+1062,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2012,4,0.0
+1063,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2012,4,0.0
+1064,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2013,1,10718.11
+1065,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2013,1,10006.35
+1066,NGLs [note 3],ngls,gb.indigenous_production.ngls,2013,1,594.12
+1067,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2013,1,117.65
+1068,Imports [note 4],import,gb.import.total,2013,1,14510.54
+1069,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2013,1,12880.13
+1070,Feedstocks,feedstocks,gb.import.feedstocks,2013,1,1630.41
+1071,Exports [note 4],export,gb.export.total,2013,1,8685.58
+1072,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2013,1,8289.61
+1073,Feedstocks,feedstocks,gb.export.feedstocks,2013,1,395.98
+1074,Stock change [note 5],stock_change,gb.stock_change,2013,1,555.45
+1075,Transfers [note 6],transfers,gb.transfers,2013,1,-520.73
+1076,Total supply,total_supply,gb.total_supply,2013,1,16577.79
+1077,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2013,1,-93.22
+1078,Total demand,total_demand,gb.total_demand,2013,1,16671.01
+1079,Transformation,transformation,gb.transformation.total,2013,1,16671.01
+1080,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2013,1,16671.01
+1081,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2013,1,0.0
+1082,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2013,1,0.0
+1083,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2013,2,10496.19
+1084,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2013,2,9728.7
+1085,NGLs [note 3],ngls,gb.indigenous_production.ngls,2013,2,668.25
+1086,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2013,2,99.25
+1087,Imports [note 4],import,gb.import.total,2013,2,16344.48
+1088,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2013,2,14773.1
+1089,Feedstocks,feedstocks,gb.import.feedstocks,2013,2,1571.38
+1090,Exports [note 4],export,gb.export.total,2013,2,8649.4
+1091,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2013,2,8287.02
+1092,Feedstocks,feedstocks,gb.export.feedstocks,2013,2,362.38
+1093,Stock change [note 5],stock_change,gb.stock_change,2013,2,-222.44
+1094,Transfers [note 6],transfers,gb.transfers,2013,2,-598.4
+1095,Total supply,total_supply,gb.total_supply,2013,2,17370.44
+1096,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2013,2,-21.47
+1097,Total demand,total_demand,gb.total_demand,2013,2,17391.91
+1098,Transformation,transformation,gb.transformation.total,2013,2,17391.91
+1099,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2013,2,17391.91
+1100,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2013,2,0.0
+1101,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2013,2,0.0
+1102,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2013,3,9218.7
+1103,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2013,3,8646.83
+1104,NGLs [note 3],ngls,gb.indigenous_production.ngls,2013,3,461.27
+1105,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2013,3,110.59
+1106,Imports [note 4],import,gb.import.total,2013,3,15145.4
+1107,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2013,3,13532.9
+1108,Feedstocks,feedstocks,gb.import.feedstocks,2013,3,1612.5
+1109,Exports [note 4],export,gb.export.total,2013,3,7452.04
+1110,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2013,3,7028.12
+1111,Feedstocks,feedstocks,gb.export.feedstocks,2013,3,423.93
+1112,Stock change [note 5],stock_change,gb.stock_change,2013,3,615.45
+1113,Transfers [note 6],transfers,gb.transfers,2013,3,-506.87
+1114,Total supply,total_supply,gb.total_supply,2013,3,17020.63
+1115,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2013,3,51.14
+1116,Total demand,total_demand,gb.total_demand,2013,3,16969.49
+1117,Transformation,transformation,gb.transformation.total,2013,3,16969.49
+1118,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2013,3,16969.49
+1119,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2013,3,0.0
+1120,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2013,3,0.0
+1121,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2013,4,10667.8
+1122,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2013,4,10074.48
+1123,NGLs [note 3],ngls,gb.indigenous_production.ngls,2013,4,466.4
+1124,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2013,4,126.92
+1125,Imports [note 4],import,gb.import.total,2013,4,12966.32
+1126,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2013,4,11283.77
+1127,Feedstocks,feedstocks,gb.import.feedstocks,2013,4,1682.56
+1128,Exports [note 4],export,gb.export.total,2013,4,8318.14
+1129,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2013,4,8064.92
+1130,Feedstocks,feedstocks,gb.export.feedstocks,2013,4,253.22
+1131,Stock change [note 5],stock_change,gb.stock_change,2013,4,-224.48
+1132,Transfers [note 6],transfers,gb.transfers,2013,4,-132.28
+1133,Total supply,total_supply,gb.total_supply,2013,4,14959.22
+1134,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2013,4,19.73
+1135,Total demand,total_demand,gb.total_demand,2013,4,14939.49
+1136,Transformation,transformation,gb.transformation.total,2013,4,14939.49
+1137,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2013,4,14939.49
+1138,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2013,4,0.0
+1139,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2013,4,0.0
+1140,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2014,1,11163.92
+1141,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2014,1,10368.89
+1142,NGLs [note 3],ngls,gb.indigenous_production.ngls,2014,1,683.32
+1143,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2014,1,111.71
+1144,Imports [note 4],import,gb.import.total,2014,1,13017.95
+1145,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2014,1,11618.87
+1146,Feedstocks,feedstocks,gb.import.feedstocks,2014,1,1399.08
+1147,Exports [note 4],export,gb.export.total,2014,1,8001.18
+1148,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2014,1,7780.47
+1149,Feedstocks,feedstocks,gb.export.feedstocks,2014,1,220.71
+1150,Stock change [note 5],stock_change,gb.stock_change,2014,1,-288.03
+1151,Transfers [note 6],transfers,gb.transfers,2014,1,-353.96
+1152,Total supply,total_supply,gb.total_supply,2014,1,15538.69
+1153,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2014,1,21.49
+1154,Total demand,total_demand,gb.total_demand,2014,1,15517.21
+1155,Transformation,transformation,gb.transformation.total,2014,1,15517.21
+1156,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2014,1,15517.21
+1157,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2014,1,0.0
+1158,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2014,1,0.0
+1159,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2014,2,10357.87
+1160,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2014,2,9634.48
+1161,NGLs [note 3],ngls,gb.indigenous_production.ngls,2014,2,643.95
+1162,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2014,2,79.44
+1163,Imports [note 4],import,gb.import.total,2014,2,12481.25
+1164,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2014,2,11339.56
+1165,Feedstocks,feedstocks,gb.import.feedstocks,2014,2,1141.69
+1166,Exports [note 4],export,gb.export.total,2014,2,7446.45
+1167,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2014,2,7164.18
+1168,Feedstocks,feedstocks,gb.export.feedstocks,2014,2,282.27
+1169,Stock change [note 5],stock_change,gb.stock_change,2014,2,63.03
+1170,Transfers [note 6],transfers,gb.transfers,2014,2,-323.63
+1171,Total supply,total_supply,gb.total_supply,2014,2,15132.07
+1172,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2014,2,-2.42
+1173,Total demand,total_demand,gb.total_demand,2014,2,15134.49
+1174,Transformation,transformation,gb.transformation.total,2014,2,15134.49
+1175,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2014,2,15134.49
+1176,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2014,2,0.0
+1177,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2014,2,0.0
+1178,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2014,3,8295.7
+1179,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2014,3,7691.62
+1180,NGLs [note 3],ngls,gb.indigenous_production.ngls,2014,3,502.94
+1181,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2014,3,101.14
+1182,Imports [note 4],import,gb.import.total,2014,3,13963.97
+1183,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2014,3,12830.99
+1184,Feedstocks,feedstocks,gb.import.feedstocks,2014,3,1132.99
+1185,Exports [note 4],export,gb.export.total,2014,3,6906.21
+1186,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2014,3,6633.57
+1187,Feedstocks,feedstocks,gb.export.feedstocks,2014,3,272.63
+1188,Stock change [note 5],stock_change,gb.stock_change,2014,3,198.87
+1189,Transfers [note 6],transfers,gb.transfers,2014,3,-306.11
+1190,Total supply,total_supply,gb.total_supply,2014,3,15246.23
+1191,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2014,3,-24.01
+1192,Total demand,total_demand,gb.total_demand,2014,3,15270.23
+1193,Transformation,transformation,gb.transformation.total,2014,3,15270.23
+1194,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2014,3,15270.23
+1195,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2014,3,0.0
+1196,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2014,3,0.0
+1197,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2014,4,10510.27
+1198,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2014,4,9779.28
+1199,NGLs [note 3],ngls,gb.indigenous_production.ngls,2014,4,623.45
+1200,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2014,4,107.54
+1201,Imports [note 4],import,gb.import.total,2014,4,14174.37
+1202,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2014,4,13100.73
+1203,Feedstocks,feedstocks,gb.import.feedstocks,2014,4,1073.64
+1204,Exports [note 4],export,gb.export.total,2014,4,8515.06
+1205,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2014,4,8231.12
+1206,Feedstocks,feedstocks,gb.export.feedstocks,2014,4,283.95
+1207,Stock change [note 5],stock_change,gb.stock_change,2014,4,-565.7
+1208,Transfers [note 6],transfers,gb.transfers,2014,4,-454.8
+1209,Total supply,total_supply,gb.total_supply,2014,4,15149.07
+1210,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2014,4,8.45
+1211,Total demand,total_demand,gb.total_demand,2014,4,15140.62
+1212,Transformation,transformation,gb.transformation.total,2014,4,15140.62
+1213,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2014,4,15140.62
+1214,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2014,4,0.0
+1215,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2014,4,0.0
+1216,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2015,1,10835.63
+1217,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2015,1,10162.61
+1218,NGLs [note 3],ngls,gb.indigenous_production.ngls,2015,1,577.09
+1219,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2015,1,95.92
+1220,Imports [note 4],import,gb.import.total,2015,1,12037.06
+1221,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2015,1,10952.44
+1222,Feedstocks,feedstocks,gb.import.feedstocks,2015,1,1084.61
+1223,Exports [note 4],export,gb.export.total,2015,1,8095.88
+1224,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2015,1,7611.76
+1225,Feedstocks,feedstocks,gb.export.feedstocks,2015,1,484.11
+1226,Stock change [note 5],stock_change,gb.stock_change,2015,1,-58.85
+1227,Transfers [note 6],transfers,gb.transfers,2015,1,-99.6
+1228,Total supply,total_supply,gb.total_supply,2015,1,14618.36
+1229,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2015,1,-14.68
+1230,Total demand,total_demand,gb.total_demand,2015,1,14633.03
+1231,Transformation,transformation,gb.transformation.total,2015,1,14633.03
+1232,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2015,1,14633.03
+1233,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2015,1,0.0
+1234,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2015,1,0.0
+1235,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2015,2,12141.02
+1236,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2015,2,11363.61
+1237,NGLs [note 3],ngls,gb.indigenous_production.ngls,2015,2,689.06
+1238,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2015,2,88.35
+1239,Imports [note 4],import,gb.import.total,2015,2,12034.81
+1240,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2015,2,10931.07
+1241,Feedstocks,feedstocks,gb.import.feedstocks,2015,2,1103.74
+1242,Exports [note 4],export,gb.export.total,2015,2,9309.1
+1243,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2015,2,8846.27
+1244,Feedstocks,feedstocks,gb.export.feedstocks,2015,2,462.84
+1245,Stock change [note 5],stock_change,gb.stock_change,2015,2,-384.1
+1246,Transfers [note 6],transfers,gb.transfers,2015,2,-381.67
+1247,Total supply,total_supply,gb.total_supply,2015,2,14100.96
+1248,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2015,2,-1.59
+1249,Total demand,total_demand,gb.total_demand,2015,2,14102.55
+1250,Transformation,transformation,gb.transformation.total,2015,2,14102.55
+1251,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2015,2,14102.55
+1252,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2015,2,0.0
+1253,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2015,2,0.0
+1254,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2015,3,10515.01
+1255,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2015,3,9895.32
+1256,NGLs [note 3],ngls,gb.indigenous_production.ngls,2015,3,507.55
+1257,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2015,3,112.14
+1258,Imports [note 4],import,gb.import.total,2015,3,12979.05
+1259,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2015,3,11395.85
+1260,Feedstocks,feedstocks,gb.import.feedstocks,2015,3,1583.2
+1261,Exports [note 4],export,gb.export.total,2015,3,7908.26
+1262,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2015,3,7278.66
+1263,Feedstocks,feedstocks,gb.export.feedstocks,2015,3,629.6
+1264,Stock change [note 5],stock_change,gb.stock_change,2015,3,970.49
+1265,Transfers [note 6],transfers,gb.transfers,2015,3,-225.07
+1266,Total supply,total_supply,gb.total_supply,2015,3,16331.22
+1267,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2015,3,-16.03
+1268,Total demand,total_demand,gb.total_demand,2015,3,16347.25
+1269,Transformation,transformation,gb.transformation.total,2015,3,16347.25
+1270,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2015,3,16347.25
+1271,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2015,3,0.0
+1272,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2015,3,0.0
+1273,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2015,4,12206.46
+1274,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2015,4,11404.34
+1275,NGLs [note 3],ngls,gb.indigenous_production.ngls,2015,4,688.14
+1276,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2015,4,113.97
+1277,Imports [note 4],import,gb.import.total,2015,4,13548.09
+1278,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2015,4,12001.45
+1279,Feedstocks,feedstocks,gb.import.feedstocks,2015,4,1546.64
+1280,Exports [note 4],export,gb.export.total,2015,4,8396.19
+1281,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2015,4,8083.13
+1282,Feedstocks,feedstocks,gb.export.feedstocks,2015,4,313.06
+1283,Stock change [note 5],stock_change,gb.stock_change,2015,4,-625.66
+1284,Transfers [note 6],transfers,gb.transfers,2015,4,-445.39
+1285,Total supply,total_supply,gb.total_supply,2015,4,16287.31
+1286,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2015,4,-20.67
+1287,Total demand,total_demand,gb.total_demand,2015,4,16307.98
+1288,Transformation,transformation,gb.transformation.total,2015,4,16307.98
+1289,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2015,4,16307.98
+1290,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2015,4,0.0
+1291,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2015,4,0.0
+1292,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2016,1,12715.78
+1293,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2016,1,11815.93
+1294,NGLs [note 3],ngls,gb.indigenous_production.ngls,2016,1,783.68
+1295,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2016,1,116.17
+1296,Imports [note 4],import,gb.import.total,2016,1,11478.57
+1297,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2016,1,9840.92
+1298,Feedstocks,feedstocks,gb.import.feedstocks,2016,1,1637.65
+1299,Exports [note 4],export,gb.export.total,2016,1,10089.94
+1300,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2016,1,9459.82
+1301,Feedstocks,feedstocks,gb.export.feedstocks,2016,1,630.12
+1302,Stock change [note 5],stock_change,gb.stock_change,2016,1,355.08
+1303,Transfers [note 6],transfers,gb.transfers,2016,1,-234.84
+1304,Total supply,total_supply,gb.total_supply,2016,1,14224.64
+1305,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2016,1,3.25
+1306,Total demand,total_demand,gb.total_demand,2016,1,14221.39
+1307,Transformation,transformation,gb.transformation.total,2016,1,14221.39
+1308,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2016,1,14221.39
+1309,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2016,1,0.0
+1310,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2016,1,0.0
+1311,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2016,2,12209.88
+1312,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2016,2,11347.39
+1313,NGLs [note 3],ngls,gb.indigenous_production.ngls,2016,2,757.42
+1314,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2016,2,105.07
+1315,Imports [note 4],import,gb.import.total,2016,2,11846.32
+1316,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2016,2,10172.4
+1317,Feedstocks,feedstocks,gb.import.feedstocks,2016,2,1673.92
+1318,Exports [note 4],export,gb.export.total,2016,2,7976.12
+1319,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2016,2,7543.5
+1320,Feedstocks,feedstocks,gb.export.feedstocks,2016,2,432.62
+1321,Stock change [note 5],stock_change,gb.stock_change,2016,2,-492.45
+1322,Transfers [note 6],transfers,gb.transfers,2016,2,-313.79
+1323,Total supply,total_supply,gb.total_supply,2016,2,15273.85
+1324,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2016,2,33.65
+1325,Total demand,total_demand,gb.total_demand,2016,2,15240.19
+1326,Transformation,transformation,gb.transformation.total,2016,2,15240.19
+1327,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2016,2,15240.19
+1328,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2016,2,0.0
+1329,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2016,2,0.0
+1330,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2016,3,11376.66
+1331,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2016,3,10559.62
+1332,NGLs [note 3],ngls,gb.indigenous_production.ngls,2016,3,717.04
+1333,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2016,3,99.99
+1334,Imports [note 4],import,gb.import.total,2016,3,12328.09
+1335,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2016,3,10673.66
+1336,Feedstocks,feedstocks,gb.import.feedstocks,2016,3,1654.44
+1337,Exports [note 4],export,gb.export.total,2016,3,8224.57
+1338,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2016,3,7930.83
+1339,Feedstocks,feedstocks,gb.export.feedstocks,2016,3,293.74
+1340,Stock change [note 5],stock_change,gb.stock_change,2016,3,95.31
+1341,Transfers [note 6],transfers,gb.transfers,2016,3,-208.4
+1342,Total supply,total_supply,gb.total_supply,2016,3,15367.08
+1343,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2016,3,-4.65
+1344,Total demand,total_demand,gb.total_demand,2016,3,15371.73
+1345,Transformation,transformation,gb.transformation.total,2016,3,15371.73
+1346,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2016,3,15371.73
+1347,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2016,3,0.0
+1348,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2016,3,0.0
+1349,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2016,4,11569.76
+1350,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2016,4,10582.91
+1351,NGLs [note 3],ngls,gb.indigenous_production.ngls,2016,4,880.6
+1352,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2016,4,106.25
+1353,Imports [note 4],import,gb.import.total,2016,4,13136.07
+1354,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2016,4,11718.82
+1355,Feedstocks,feedstocks,gb.import.feedstocks,2016,4,1417.25
+1356,Exports [note 4],export,gb.export.total,2016,4,8565.15
+1357,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2016,4,8312.42
+1358,Feedstocks,feedstocks,gb.export.feedstocks,2016,4,252.73
+1359,Stock change [note 5],stock_change,gb.stock_change,2016,4,-82.7
+1360,Transfers [note 6],transfers,gb.transfers,2016,4,-480.21
+1361,Total supply,total_supply,gb.total_supply,2016,4,15577.77
+1362,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2016,4,15.64
+1363,Total demand,total_demand,gb.total_demand,2016,4,15562.13
+1364,Transformation,transformation,gb.transformation.total,2016,4,15562.13
+1365,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2016,4,15562.13
+1366,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2016,4,0.0
+1367,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2016,4,0.0
+1368,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2017,1,12126.83
+1369,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2017,1,11100.11
+1370,NGLs [note 3],ngls,gb.indigenous_production.ngls,2017,1,911.01
+1371,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2017,1,115.72
+1372,Imports [note 4],import,gb.import.total,2017,1,12476.31
+1373,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2017,1,10989.57
+1374,Feedstocks,feedstocks,gb.import.feedstocks,2017,1,1486.74
+1375,Exports [note 4],export,gb.export.total,2017,1,9823.55
+1376,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2017,1,9470.19
+1377,Feedstocks,feedstocks,gb.export.feedstocks,2017,1,353.36
+1378,Stock change [note 5],stock_change,gb.stock_change,2017,1,413.66
+1379,Transfers [note 6],transfers,gb.transfers,2017,1,-609.32
+1380,Total supply,total_supply,gb.total_supply,2017,1,14583.93
+1381,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2017,1,-7.17
+1382,Total demand,total_demand,gb.total_demand,2017,1,14591.1
+1383,Transformation,transformation,gb.transformation.total,2017,1,14591.1
+1384,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2017,1,14591.1
+1385,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2017,1,0.0
+1386,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2017,1,0.0
+1387,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2017,2,11961.45
+1388,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2017,2,10917.78
+1389,NGLs [note 3],ngls,gb.indigenous_production.ngls,2017,2,940.38
+1390,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2017,2,103.29
+1391,Imports [note 4],import,gb.import.total,2017,2,13703.33
+1392,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2017,2,11720.03
+1393,Feedstocks,feedstocks,gb.import.feedstocks,2017,2,1983.31
+1394,Exports [note 4],export,gb.export.total,2017,2,9692.3
+1395,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2017,2,9366.91
+1396,Feedstocks,feedstocks,gb.export.feedstocks,2017,2,325.39
+1397,Stock change [note 5],stock_change,gb.stock_change,2017,2,-93.66
+1398,Transfers [note 6],transfers,gb.transfers,2017,2,-582.09
+1399,Total supply,total_supply,gb.total_supply,2017,2,15296.72
+1400,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2017,2,15.0
+1401,Total demand,total_demand,gb.total_demand,2017,2,15281.72
+1402,Transformation,transformation,gb.transformation.total,2017,2,15281.72
+1403,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2017,2,15281.72
+1404,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2017,2,0.0
+1405,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2017,2,0.0
+1406,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2017,3,11324.38
+1407,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2017,3,10459.65
+1408,NGLs [note 3],ngls,gb.indigenous_production.ngls,2017,3,764.35
+1409,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2017,3,100.38
+1410,Imports [note 4],import,gb.import.total,2017,3,13990.96
+1411,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2017,3,12385.59
+1412,Feedstocks,feedstocks,gb.import.feedstocks,2017,3,1605.37
+1413,Exports [note 4],export,gb.export.total,2017,3,9635.82
+1414,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2017,3,9194.89
+1415,Feedstocks,feedstocks,gb.export.feedstocks,2017,3,440.93
+1416,Stock change [note 5],stock_change,gb.stock_change,2017,3,191.42
+1417,Transfers [note 6],transfers,gb.transfers,2017,3,-435.83
+1418,Total supply,total_supply,gb.total_supply,2017,3,15435.11
+1419,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2017,3,27.25
+1420,Total demand,total_demand,gb.total_demand,2017,3,15407.86
+1421,Transformation,transformation,gb.transformation.total,2017,3,15407.86
+1422,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2017,3,15407.86
+1423,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2017,3,0.0
+1424,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2017,3,0.0
+1425,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2017,4,11636.63
+1426,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2017,4,10707.13
+1427,NGLs [note 3],ngls,gb.indigenous_production.ngls,2017,4,829.93
+1428,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2017,4,99.58
+1429,Imports [note 4],import,gb.import.total,2017,4,13120.2
+1430,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2017,4,11528.41
+1431,Feedstocks,feedstocks,gb.import.feedstocks,2017,4,1591.8
+1432,Exports [note 4],export,gb.export.total,2017,4,9167.17
+1433,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2017,4,8830.75
+1434,Feedstocks,feedstocks,gb.export.feedstocks,2017,4,336.42
+1435,Stock change [note 5],stock_change,gb.stock_change,2017,4,-181.46
+1436,Transfers [note 6],transfers,gb.transfers,2017,4,-460.87
+1437,Total supply,total_supply,gb.total_supply,2017,4,14947.34
+1438,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2017,4,-28.57
+1439,Total demand,total_demand,gb.total_demand,2017,4,14975.92
+1440,Transformation,transformation,gb.transformation.total,2017,4,14975.92
+1441,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2017,4,14975.92
+1442,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2017,4,0.0
+1443,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2017,4,0.0
+1444,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2018,1,12851.32
+1445,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2018,1,11865.41
+1446,NGLs [note 3],ngls,gb.indigenous_production.ngls,2018,1,885.81
+1447,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2018,1,100.1
+1448,Imports [note 4],import,gb.import.total,2018,1,11265.55
+1449,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2018,1,9651.92
+1450,Feedstocks,feedstocks,gb.import.feedstocks,2018,1,1613.62
+1451,Exports [note 4],export,gb.export.total,2018,1,10868.01
+1452,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2018,1,10625.92
+1453,Feedstocks,feedstocks,gb.export.feedstocks,2018,1,242.09
+1454,Stock change [note 5],stock_change,gb.stock_change,2018,1,174.62
+1455,Transfers [note 6],transfers,gb.transfers,2018,1,-252.94
+1456,Total supply,total_supply,gb.total_supply,2018,1,13170.53
+1457,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2018,1,-7.9
+1458,Total demand,total_demand,gb.total_demand,2018,1,13178.44
+1459,Transformation,transformation,gb.transformation.total,2018,1,13178.44
+1460,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2018,1,13178.44
+1461,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2018,1,0.0
+1462,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2018,1,0.0
+1463,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2018,2,13498.96
+1464,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2018,2,12562.13
+1465,NGLs [note 3],ngls,gb.indigenous_production.ngls,2018,2,838.06
+1466,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2018,2,98.77
+1467,Imports [note 4],import,gb.import.total,2018,2,13303.83
+1468,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2018,2,11747.7
+1469,Feedstocks,feedstocks,gb.import.feedstocks,2018,2,1556.13
+1470,Exports [note 4],export,gb.export.total,2018,2,11376.53
+1471,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2018,2,10900.93
+1472,Feedstocks,feedstocks,gb.export.feedstocks,2018,2,475.6
+1473,Stock change [note 5],stock_change,gb.stock_change,2018,2,-930.78
+1474,Transfers [note 6],transfers,gb.transfers,2018,2,-326.97
+1475,Total supply,total_supply,gb.total_supply,2018,2,14168.51
+1476,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2018,2,-2.27
+1477,Total demand,total_demand,gb.total_demand,2018,2,14170.78
+1478,Transformation,transformation,gb.transformation.total,2018,2,14170.78
+1479,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2018,2,14170.78
+1480,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2018,2,0.0
+1481,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2018,2,0.0
+1482,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2018,3,11650.46
+1483,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2018,3,10794.2
+1484,NGLs [note 3],ngls,gb.indigenous_production.ngls,2018,3,757.51
+1485,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2018,3,98.75
+1486,Imports [note 4],import,gb.import.total,2018,3,13696.2
+1487,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2018,3,11865.68
+1488,Feedstocks,feedstocks,gb.import.feedstocks,2018,3,1830.51
+1489,Exports [note 4],export,gb.export.total,2018,3,10113.04
+1490,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2018,3,9666.29
+1491,Feedstocks,feedstocks,gb.export.feedstocks,2018,3,446.75
+1492,Stock change [note 5],stock_change,gb.stock_change,2018,3,800.59
+1493,Transfers [note 6],transfers,gb.transfers,2018,3,-339.68
+1494,Total supply,total_supply,gb.total_supply,2018,3,15694.53
+1495,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2018,3,4.22
+1496,Total demand,total_demand,gb.total_demand,2018,3,15690.31
+1497,Transformation,transformation,gb.transformation.total,2018,3,15690.31
+1498,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2018,3,15690.31
+1499,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2018,3,0.0
+1500,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2018,3,0.0
+1501,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2018,4,13549.99
+1502,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2018,4,12626.57
+1503,NGLs [note 3],ngls,gb.indigenous_production.ngls,2018,4,857.85
+1504,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2018,4,65.57
+1505,Imports [note 4],import,gb.import.total,2018,4,14002.36
+1506,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2018,4,12384.95
+1507,Feedstocks,feedstocks,gb.import.feedstocks,2018,4,1617.41
+1508,Exports [note 4],export,gb.export.total,2018,4,12150.33
+1509,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2018,4,11388.98
+1510,Feedstocks,feedstocks,gb.export.feedstocks,2018,4,761.35
+1511,Stock change [note 5],stock_change,gb.stock_change,2018,4,94.35
+1512,Transfers [note 6],transfers,gb.transfers,2018,4,154.71
+1513,Total supply,total_supply,gb.total_supply,2018,4,15651.07
+1514,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2018,4,-6.65
+1515,Total demand,total_demand,gb.total_demand,2018,4,15657.73
+1516,Transformation,transformation,gb.transformation.total,2018,4,15657.73
+1517,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2018,4,15657.73
+1518,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2018,4,0.0
+1519,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2018,4,0.0
+1520,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2019,1,13880.29
+1521,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2019,1,12928.6
+1522,NGLs [note 3],ngls,gb.indigenous_production.ngls,2019,1,848.43
+1523,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2019,1,103.25
+1524,Imports [note 4],import,gb.import.total,2019,1,12977.07
+1525,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2019,1,11349.54
+1526,Feedstocks,feedstocks,gb.import.feedstocks,2019,1,1627.54
+1527,Exports [note 4],export,gb.export.total,2019,1,11186.95
+1528,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2019,1,10860.25
+1529,Feedstocks,feedstocks,gb.export.feedstocks,2019,1,326.7
+1530,Stock change [note 5],stock_change,gb.stock_change,2019,1,-564.6
+1531,Transfers [note 6],transfers,gb.transfers,2019,1,-395.7
+1532,Total supply,total_supply,gb.total_supply,2019,1,14710.11
+1533,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2019,1,-0.11
+1534,Total demand,total_demand,gb.total_demand,2019,1,14710.22
+1535,Transformation,transformation,gb.transformation.total,2019,1,14710.22
+1536,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2019,1,14710.22
+1537,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2019,1,0.0
+1538,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2019,1,0.0
+1539,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2019,2,13159.31
+1540,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2019,2,12264.69
+1541,NGLs [note 3],ngls,gb.indigenous_production.ngls,2019,2,823.77
+1542,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2019,2,70.85
+1543,Imports [note 4],import,gb.import.total,2019,2,13055.67
+1544,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2019,2,11533.44
+1545,Feedstocks,feedstocks,gb.import.feedstocks,2019,2,1522.23
+1546,Exports [note 4],export,gb.export.total,2019,2,12007.39
+1547,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2019,2,11462.9
+1548,Feedstocks,feedstocks,gb.export.feedstocks,2019,2,544.49
+1549,Stock change [note 5],stock_change,gb.stock_change,2019,2,4.79
+1550,Transfers [note 6],transfers,gb.transfers,2019,2,-281.65
+1551,Total supply,total_supply,gb.total_supply,2019,2,13930.73
+1552,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2019,2,3.8
+1553,Total demand,total_demand,gb.total_demand,2019,2,13926.94
+1554,Transformation,transformation,gb.transformation.total,2019,2,13926.94
+1555,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2019,2,13926.94
+1556,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2019,2,0.0
+1557,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2019,2,0.0
+1558,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2019,3,12561.96
+1559,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2019,3,11755.37
+1560,NGLs [note 3],ngls,gb.indigenous_production.ngls,2019,3,706.37
+1561,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2019,3,100.22
+1562,Imports [note 4],import,gb.import.total,2019,3,12455.19
+1563,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2019,3,10888.67
+1564,Feedstocks,feedstocks,gb.import.feedstocks,2019,3,1566.51
+1565,Exports [note 4],export,gb.export.total,2019,3,11047.16
+1566,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2019,3,10368.97
+1567,Feedstocks,feedstocks,gb.export.feedstocks,2019,3,678.19
+1568,Stock change [note 5],stock_change,gb.stock_change,2019,3,635.76
+1569,Transfers [note 6],transfers,gb.transfers,2019,3,287.18
+1570,Total supply,total_supply,gb.total_supply,2019,3,14892.93
+1571,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2019,3,-3.37
+1572,Total demand,total_demand,gb.total_demand,2019,3,14896.3
+1573,Transformation,transformation,gb.transformation.total,2019,3,14896.3
+1574,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2019,3,14896.3
+1575,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2019,3,0.0
+1576,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2019,3,0.0
+1577,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2019,4,13254.64
+1578,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2019,4,12395.44
+1579,NGLs [note 3],ngls,gb.indigenous_production.ngls,2019,4,765.7
+1580,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2019,4,93.49
+1581,Imports [note 4],import,gb.import.total,2019,4,13060.99
+1582,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2019,4,11841.71
+1583,Feedstocks,feedstocks,gb.import.feedstocks,2019,4,1219.27
+1584,Exports [note 4],export,gb.export.total,2019,4,10697.88
+1585,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2019,4,10150.53
+1586,Feedstocks,feedstocks,gb.export.feedstocks,2019,4,547.36
+1587,Stock change [note 5],stock_change,gb.stock_change,2019,4,-166.82
+1588,Transfers [note 6],transfers,gb.transfers,2019,4,226.32
+1589,Total supply,total_supply,gb.total_supply,2019,4,15677.24
+1590,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2019,4,-8.09
+1591,Total demand,total_demand,gb.total_demand,2019,4,15685.33
+1592,Transformation,transformation,gb.transformation.total,2019,4,15685.33
+1593,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2019,4,15685.33
+1594,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2019,4,0.0
+1595,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2019,4,0.0
+1596,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2020,1,13241.32
+1597,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2020,1,12305.01
+1598,NGLs [note 3],ngls,gb.indigenous_production.ngls,2020,1,817.92
+1599,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2020,1,118.39
+1600,Imports [note 4],import,gb.import.total,2020,1,11675.15
+1601,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2020,1,11180.48
+1602,Feedstocks,feedstocks,gb.import.feedstocks,2020,1,494.67
+1603,Exports [note 4],export,gb.export.total,2020,1,10680.12
+1604,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2020,1,10030.98
+1605,Feedstocks,feedstocks,gb.export.feedstocks,2020,1,649.14
+1606,Stock change [note 5],stock_change,gb.stock_change,2020,1,-49.61
+1607,Transfers [note 6],transfers,gb.transfers,2020,1,-129.68
+1608,Total supply,total_supply,gb.total_supply,2020,1,14057.06
+1609,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2020,1,-11.76
+1610,Total demand,total_demand,gb.total_demand,2020,1,14068.82
+1611,Transformation,transformation,gb.transformation.total,2020,1,14068.82
+1612,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2020,1,14068.82
+1613,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2020,1,0.0
+1614,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2020,1,0.0
+1615,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2020,2,13024.81
+1616,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2020,2,12062.68
+1617,NGLs [note 3],ngls,gb.indigenous_production.ngls,2020,2,885.86
+1618,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2020,2,76.27
+1619,Imports [note 4],import,gb.import.total,2020,2,7850.43
+1620,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2020,2,7345.38
+1621,Feedstocks,feedstocks,gb.import.feedstocks,2020,2,505.05
+1622,Exports [note 4],export,gb.export.total,2020,2,9949.32
+1623,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2020,2,9462.24
+1624,Feedstocks,feedstocks,gb.export.feedstocks,2020,2,487.08
+1625,Stock change [note 5],stock_change,gb.stock_change,2020,2,-422.12
+1626,Transfers [note 6],transfers,gb.transfers,2020,2,-273.47
+1627,Total supply,total_supply,gb.total_supply,2020,2,10230.34
+1628,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2020,2,15.12
+1629,Total demand,total_demand,gb.total_demand,2020,2,10215.22
+1630,Transformation,transformation,gb.transformation.total,2020,2,10215.22
+1631,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2020,2,10215.22
+1632,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2020,2,0.0
+1633,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2020,2,0.0
+1634,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2020,3,11092.15
+1635,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2020,3,10288.63
+1636,NGLs [note 3],ngls,gb.indigenous_production.ngls,2020,3,735.05
+1637,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2020,3,68.46
+1638,Imports [note 4],import,gb.import.total,2020,3,9821.8
+1639,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2020,3,9072.45
+1640,Feedstocks,feedstocks,gb.import.feedstocks,2020,3,749.35
+1641,Exports [note 4],export,gb.export.total,2020,3,9645.11
+1642,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2020,3,9408.09
+1643,Feedstocks,feedstocks,gb.export.feedstocks,2020,3,237.02
+1644,Stock change [note 5],stock_change,gb.stock_change,2020,3,608.22
+1645,Transfers [note 6],transfers,gb.transfers,2020,3,-233.35
+1646,Total supply,total_supply,gb.total_supply,2020,3,11643.71
+1647,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2020,3,1.87
+1648,Total demand,total_demand,gb.total_demand,2020,3,11641.84
+1649,Transformation,transformation,gb.transformation.total,2020,3,11641.84
+1650,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2020,3,11641.84
+1651,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2020,3,0.0
+1652,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2020,3,0.0
+1653,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2020,4,12003.22
+1654,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2020,4,11001.75
+1655,NGLs [note 3],ngls,gb.indigenous_production.ngls,2020,4,888.35
+1656,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2020,4,113.12
+1657,Imports [note 4],import,gb.import.total,2020,4,10226.07
+1658,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2020,4,9366.94
+1659,Feedstocks,feedstocks,gb.import.feedstocks,2020,4,859.13
+1660,Exports [note 4],export,gb.export.total,2020,4,9582.03
+1661,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2020,4,9386.53
+1662,Feedstocks,feedstocks,gb.export.feedstocks,2020,4,195.5
+1663,Stock change [note 5],stock_change,gb.stock_change,2020,4,25.76
+1664,Transfers [note 6],transfers,gb.transfers,2020,4,-363.04
+1665,Total supply,total_supply,gb.total_supply,2020,4,12309.97
+1666,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2020,4,-6.75
+1667,Total demand,total_demand,gb.total_demand,2020,4,12316.73
+1668,Transformation,transformation,gb.transformation.total,2020,4,12316.73
+1669,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2020,4,12316.73
+1670,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2020,4,0.0
+1671,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2020,4,0.0
+1672,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2021,1,11693.99
+1673,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2021,1,10827.27
+1674,NGLs [note 3],ngls,gb.indigenous_production.ngls,2021,1,781.19
+1675,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2021,1,85.53
+1676,Imports [note 4],import,gb.import.total,2021,1,7322.32
+1677,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2021,1,6589.99
+1678,Feedstocks,feedstocks,gb.import.feedstocks,2021,1,732.34
+1679,Exports [note 4],export,gb.export.total,2021,1,9244.68
+1680,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2021,1,8938.96
+1681,Feedstocks,feedstocks,gb.export.feedstocks,2021,1,305.72
+1682,Stock change [note 5],stock_change,gb.stock_change,2021,1,137.85
+1683,Transfers [note 6],transfers,gb.transfers,2021,1,-106.97
+1684,Total supply,total_supply,gb.total_supply,2021,1,9802.51
+1685,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2021,1,-6.42
+1686,Total demand,total_demand,gb.total_demand,2021,1,9808.94
+1687,Transformation,transformation,gb.transformation.total,2021,1,9808.94
+1688,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2021,1,9808.94
+1689,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2021,1,0.0
+1690,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2021,1,0.0
+1691,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2021,2,8890.36
+1692,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2021,2,8374.81
+1693,NGLs [note 3],ngls,gb.indigenous_production.ngls,2021,2,440.47
+1694,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2021,2,75.08
+1695,Imports [note 4],import,gb.import.total,2021,2,10822.68
+1696,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2021,2,9804.33
+1697,Feedstocks,feedstocks,gb.import.feedstocks,2021,2,1018.36
+1698,Exports [note 4],export,gb.export.total,2021,2,7549.78
+1699,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2021,2,7007.83
+1700,Feedstocks,feedstocks,gb.export.feedstocks,2021,2,541.94
+1701,Stock change [note 5],stock_change,gb.stock_change,2021,2,-144.83
+1702,Transfers [note 6],transfers,gb.transfers,2021,2,288.73
+1703,Total supply,total_supply,gb.total_supply,2021,2,12307.17
+1704,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2021,2,3.9
+1705,Total demand,total_demand,gb.total_demand,2021,2,12303.27
+1706,Transformation,transformation,gb.transformation.total,2021,2,12303.27
+1707,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2021,2,12303.27
+1708,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2021,2,0.0
+1709,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2021,2,0.0
+1710,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2021,3,10269.09
+1711,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2021,3,9531.75
+1712,NGLs [note 3],ngls,gb.indigenous_production.ngls,2021,3,668.89
+1713,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2021,3,68.45
+1714,Imports [note 4],import,gb.import.total,2021,3,11289.01
+1715,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2021,3,10364.03
+1716,Feedstocks,feedstocks,gb.import.feedstocks,2021,3,924.98
+1717,Exports [note 4],export,gb.export.total,2021,3,8458.99
+1718,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2021,3,8095.56
+1719,Feedstocks,feedstocks,gb.export.feedstocks,2021,3,363.44
+1720,Stock change [note 5],stock_change,gb.stock_change,2021,3,314.04
+1721,Transfers [note 6],transfers,gb.transfers,2021,3,-129.43
+1722,Total supply,total_supply,gb.total_supply,2021,3,13283.72
+1723,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2021,3,8.49
+1724,Total demand,total_demand,gb.total_demand,2021,3,13275.23
+1725,Transformation,transformation,gb.transformation.total,2021,3,13275.23
+1726,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2021,3,13275.23
+1727,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2021,3,0.0
+1728,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2021,3,0.0
+1729,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2021,4,10311.3
+1730,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2021,4,9506.96
+1731,NGLs [note 3],ngls,gb.indigenous_production.ngls,2021,4,734.65
+1732,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2021,4,69.69
+1733,Imports [note 4],import,gb.import.total,2021,4,12298.17
+1734,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2021,4,11302.46
+1735,Feedstocks,feedstocks,gb.import.feedstocks,2021,4,995.71
+1736,Exports [note 4],export,gb.export.total,2021,4,9349.28
+1737,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2021,4,8764.1
+1738,Feedstocks,feedstocks,gb.export.feedstocks,2021,4,585.18
+1739,Stock change [note 5],stock_change,gb.stock_change,2021,4,-158.58
+1740,Transfers [note 6],transfers,gb.transfers,2021,4,194.62
+1741,Total supply,total_supply,gb.total_supply,2021,4,13296.23
+1742,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2021,4,-112.94
+1743,Total demand,total_demand,gb.total_demand,2021,4,13409.17
+1744,Transformation,transformation,gb.transformation.total,2021,4,13409.17
+1745,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2021,4,13409.17
+1746,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2021,4,0.0
+1747,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2021,4,0.0
+1748,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2022,1,10434.21
+1749,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2022,1,9617.17
+1750,NGLs [note 3],ngls,gb.indigenous_production.ngls,2022,1,743.35
+1751,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2022,1,73.69
+1752,Imports [note 4],import,gb.import.total,2022,1,11921.97
+1753,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2022,1,10882.16
+1754,Feedstocks,feedstocks,gb.import.feedstocks,2022,1,1039.81
+1755,Exports [note 4],export,gb.export.total,2022,1,8627.96
+1756,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2022,1,8147.79
+1757,Feedstocks,feedstocks,gb.export.feedstocks,2022,1,480.17
+1758,Stock change [note 5],stock_change,gb.stock_change,2022,1,-11.37
+1759,Transfers [note 6],transfers,gb.transfers,2022,1,107.86
+1760,Total supply,total_supply,gb.total_supply,2022,1,13824.71
+1761,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2022,1,0.45
+1762,Total demand,total_demand,gb.total_demand,2022,1,13824.26
+1763,Transformation,transformation,gb.transformation.total,2022,1,13824.26
+1764,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2022,1,13824.26
+1765,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2022,1,0.0
+1766,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2022,1,0.0
+1767,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2022,2,9683.29
+1768,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2022,2,8904.6
+1769,NGLs [note 3],ngls,gb.indigenous_production.ngls,2022,2,711.27
+1770,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2022,2,67.41
+1771,Imports [note 4],import,gb.import.total,2022,2,11214.06
+1772,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2022,2,10349.7
+1773,Feedstocks,feedstocks,gb.import.feedstocks,2022,2,864.37
+1774,Exports [note 4],export,gb.export.total,2022,2,7354.98
+1775,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2022,2,6945.2
+1776,Feedstocks,feedstocks,gb.export.feedstocks,2022,2,409.78
+1777,Stock change [note 5],stock_change,gb.stock_change,2022,2,434.75
+1778,Transfers [note 6],transfers,gb.transfers,2022,2,24.38
+1779,Total supply,total_supply,gb.total_supply,2022,2,14001.5
+1780,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2022,2,21.13
+1781,Total demand,total_demand,gb.total_demand,2022,2,13980.37
+1782,Transformation,transformation,gb.transformation.total,2022,2,13980.37
+1783,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2022,2,13980.37
+1784,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2022,2,0.0
+1785,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2022,2,0.0
+1786,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2022,3,8638.3
+1787,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2022,3,7893.88
+1788,NGLs [note 3],ngls,gb.indigenous_production.ngls,2022,3,670.85
+1789,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2022,3,73.56
+1790,Imports [note 4],import,gb.import.total,2022,3,11953.95
+1791,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2022,3,11288.25
+1792,Feedstocks,feedstocks,gb.import.feedstocks,2022,3,665.7
+1793,Exports [note 4],export,gb.export.total,2022,3,6643.99
+1794,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2022,3,6205.05
+1795,Feedstocks,feedstocks,gb.export.feedstocks,2022,3,438.93
+1796,Stock change [note 5],stock_change,gb.stock_change,2022,3,-644.4
+1797,Transfers [note 6],transfers,gb.transfers,2022,3,106.32
+1798,Total supply,total_supply,gb.total_supply,2022,3,13410.18
+1799,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2022,3,-11.07
+1800,Total demand,total_demand,gb.total_demand,2022,3,13421.25
+1801,Transformation,transformation,gb.transformation.total,2022,3,13421.25
+1802,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2022,3,13421.25
+1803,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2022,3,0.0
+1804,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2022,3,0.0
+1805,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2022,4,9694.41
+1806,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2022,4,8932.66
+1807,NGLs [note 3],ngls,gb.indigenous_production.ngls,2022,4,691.81
+1808,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2022,4,69.94
+1809,Imports [note 4],import,gb.import.total,2022,4,11426.01
+1810,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2022,4,10498.82
+1811,Feedstocks,feedstocks,gb.import.feedstocks,2022,4,927.19
+1812,Exports [note 4],export,gb.export.total,2022,4,8301.84
+1813,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2022,4,7305.85
+1814,Feedstocks,feedstocks,gb.export.feedstocks,2022,4,995.99
+1815,Stock change [note 5],stock_change,gb.stock_change,2022,4,326.12
+1816,Transfers [note 6],transfers,gb.transfers,2022,4,470.08
+1817,Total supply,total_supply,gb.total_supply,2022,4,13614.77
+1818,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2022,4,13.78
+1819,Total demand,total_demand,gb.total_demand,2022,4,13601.0
+1820,Transformation,transformation,gb.transformation.total,2022,4,13601.0
+1821,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2022,4,13601.0
+1822,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2022,4,0.0
+1823,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2022,4,0.0
+1824,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2023,1,9210.49
+1825,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2023,1,8511.55
+1826,NGLs [note 3],ngls,gb.indigenous_production.ngls,2023,1,600.77
+1827,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2023,1,98.17
+1828,Imports [note 4],import,gb.import.total,2023,1,11417.31
+1829,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2023,1,10489.27
+1830,Feedstocks,feedstocks,gb.import.feedstocks,2023,1,928.04
+1831,Exports [note 4],export,gb.export.total,2023,1,7168.6
+1832,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2023,1,6824.68
+1833,Feedstocks,feedstocks,gb.export.feedstocks,2023,1,343.92
+1834,Stock change [note 5],stock_change,gb.stock_change,2023,1,-0.51
+1835,Transfers [note 6],transfers,gb.transfers,2023,1,6.12
+1836,Total supply,total_supply,gb.total_supply,2023,1,13464.81
+1837,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2023,1,0.66
+1838,Total demand,total_demand,gb.total_demand,2023,1,13464.15
+1839,Transformation,transformation,gb.transformation.total,2023,1,13464.15
+1840,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2023,1,13464.15
+1841,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2023,1,0.0
+1842,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2023,1,0.0
+1843,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2023,2,8461.76
+1844,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2023,2,7825.89
+1845,NGLs [note 3],ngls,gb.indigenous_production.ngls,2023,2,576.07
+1846,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2023,2,59.8
+1847,Imports [note 4],import,gb.import.total,2023,2,10937.49
+1848,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2023,2,10311.56
+1849,Feedstocks,feedstocks,gb.import.feedstocks,2023,2,625.93
+1850,Exports [note 4],export,gb.export.total,2023,2,6592.64
+1851,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2023,2,5919.97
+1852,Feedstocks,feedstocks,gb.export.feedstocks,2023,2,672.67
+1853,Stock change [note 5],stock_change,gb.stock_change,2023,2,17.03
+1854,Transfers [note 6],transfers,gb.transfers,2023,2,13.11
+1855,Total supply,total_supply,gb.total_supply,2023,2,12836.75
+1856,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2023,2,-3.02
+1857,Total demand,total_demand,gb.total_demand,2023,2,12839.76
+1858,Transformation,transformation,gb.transformation.total,2023,2,12839.76
+1859,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2023,2,12839.76
+1860,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2023,2,0.0
+1861,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2023,2,0.0
+1862,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2023,3,7789.25
+1863,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2023,3,7178.76
+1864,NGLs [note 3],ngls,gb.indigenous_production.ngls,2023,3,540.62
+1865,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2023,3,69.87
+1866,Imports [note 4],import,gb.import.total,2023,3,12020.63
+1867,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2023,3,10794.83
+1868,Feedstocks,feedstocks,gb.import.feedstocks,2023,3,1225.8
+1869,Exports [note 4],export,gb.export.total,2023,3,6833.5
+1870,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2023,3,6157.21
+1871,Feedstocks,feedstocks,gb.export.feedstocks,2023,3,676.29
+1872,Stock change [note 5],stock_change,gb.stock_change,2023,3,-165.9
+1873,Transfers [note 6],transfers,gb.transfers,2023,3,-43.52
+1874,Total supply,total_supply,gb.total_supply,2023,3,12766.96
+1875,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2023,3,-3.82
+1876,Total demand,total_demand,gb.total_demand,2023,3,12770.78
+1877,Transformation,transformation,gb.transformation.total,2023,3,12770.78
+1878,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2023,3,12770.78
+1879,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2023,3,0.0
+1880,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2023,3,0.0
+1881,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2023,4,8208.65
+1882,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2023,4,7586.16
+1883,NGLs [note 3],ngls,gb.indigenous_production.ngls,2023,4,541.58
+1884,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2023,4,80.91
+1885,Imports [note 4],import,gb.import.total,2023,4,10711.13
+1886,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2023,4,9793.22
+1887,Feedstocks,feedstocks,gb.import.feedstocks,2023,4,917.91
+1888,Exports [note 4],export,gb.export.total,2023,4,6880.24
+1889,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2023,4,6359.25
+1890,Feedstocks,feedstocks,gb.export.feedstocks,2023,4,520.99
+1891,Stock change [note 5],stock_change,gb.stock_change,2023,4,-106.52
+1892,Transfers [note 6],transfers,gb.transfers,2023,4,-10.87
+1893,Total supply,total_supply,gb.total_supply,2023,4,11922.15
+1894,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2023,4,19.75
+1895,Total demand,total_demand,gb.total_demand,2023,4,11902.4
+1896,Transformation,transformation,gb.transformation.total,2023,4,11902.4
+1897,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2023,4,11902.4
+1898,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2023,4,0.0
+1899,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2023,4,0.0
+1900,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2024,1,8054.15
+1901,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2024,1,7368.62
+1902,NGLs [note 3],ngls,gb.indigenous_production.ngls,2024,1,603.21
+1903,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2024,1,82.32
+1904,Imports [note 4],import,gb.import.total,2024,1,11011.75
+1905,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2024,1,10067.02
+1906,Feedstocks,feedstocks,gb.import.feedstocks,2024,1,944.72
+1907,Exports [note 4],export,gb.export.total,2024,1,6643.93
+1908,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2024,1,6259.57
+1909,Feedstocks,feedstocks,gb.export.feedstocks,2024,1,384.36
+1910,Stock change [note 5],stock_change,gb.stock_change,2024,1,357.65
+1911,Transfers [note 6],transfers,gb.transfers,2024,1,7.44
+1912,Total supply,total_supply,gb.total_supply,2024,1,12787.06
+1913,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2024,1,-2.62
+1914,Total demand,total_demand,gb.total_demand,2024,1,12789.68
+1915,Transformation,transformation,gb.transformation.total,2024,1,12789.68
+1916,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2024,1,12789.68
+1917,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2024,1,0.0
+1918,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2024,1,0.0
+1919,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2024,2,7654.58
+1920,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2024,2,6960.66
+1921,NGLs [note 3],ngls,gb.indigenous_production.ngls,2024,2,611.61
+1922,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2024,2,82.31
+1923,Imports [note 4],import,gb.import.total,2024,2,12466.04
+1924,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2024,2,11518.69
+1925,Feedstocks,feedstocks,gb.import.feedstocks,2024,2,947.34
+1926,Exports [note 4],export,gb.export.total,2024,2,7631.53
+1927,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2024,2,6933.2
+1928,Feedstocks,feedstocks,gb.export.feedstocks,2024,2,698.33
+1929,Stock change [note 5],stock_change,gb.stock_change,2024,2,223.01
+1930,Transfers [note 6],transfers,gb.transfers,2024,2,5.67
+1931,Total supply,total_supply,gb.total_supply,2024,2,12717.77
+1932,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2024,2,-11.21
+1933,Total demand,total_demand,gb.total_demand,2024,2,12728.97
+1934,Transformation,transformation,gb.transformation.total,2024,2,12728.97
+1935,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2024,2,12728.97
+1936,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2024,2,0.0
+1937,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2024,2,0.0
+1938,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2024,3,6979.99
+1939,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2024,3,6386.71
+1940,NGLs [note 3],ngls,gb.indigenous_production.ngls,2024,3,522.67
+1941,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2024,3,70.61
+1942,Imports [note 4],import,gb.import.total,2024,3,11596.68
+1943,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2024,3,10762.8
+1944,Feedstocks,feedstocks,gb.import.feedstocks,2024,3,833.88
+1945,Exports [note 4],export,gb.export.total,2024,3,6239.71
+1946,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2024,3,5668.39
+1947,Feedstocks,feedstocks,gb.export.feedstocks,2024,3,571.32
+1948,Stock change [note 5],stock_change,gb.stock_change,2024,3,133.0
+1949,Transfers [note 6],transfers,gb.transfers,2024,3,137.49
+1950,Total supply,total_supply,gb.total_supply,2024,3,12607.45
+1951,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2024,3,-1.75
+1952,Total demand,total_demand,gb.total_demand,2024,3,12609.2
+1953,Transformation,transformation,gb.transformation.total,2024,3,12609.2
+1954,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2024,3,12609.2
+1955,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2024,3,0.0
+1956,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2024,3,0.0
+1957,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2024,4,7969.08
+1958,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2024,4,7303.34
+1959,NGLs [note 3],ngls,gb.indigenous_production.ngls,2024,4,630.8
+1960,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2024,4,34.94
+1961,Imports [note 4],import,gb.import.total,2024,4,12883.29
+1962,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2024,4,12224.87
+1963,Feedstocks,feedstocks,gb.import.feedstocks,2024,4,658.42
+1964,Exports [note 4],export,gb.export.total,2024,4,7764.96
+1965,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2024,4,6920.74
+1966,Feedstocks,feedstocks,gb.export.feedstocks,2024,4,844.22
+1967,Stock change [note 5],stock_change,gb.stock_change,2024,4,-171.01
+1968,Transfers [note 6],transfers,gb.transfers,2024,4,550.25
+1969,Total supply,total_supply,gb.total_supply,2024,4,13466.64
+1970,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2024,4,-16.08
+1971,Total demand,total_demand,gb.total_demand,2024,4,13482.72
+1972,Transformation,transformation,gb.transformation.total,2024,4,13482.72
+1973,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2024,4,13482.72
+1974,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2024,4,0.0
+1975,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2024,4,0.0
+1976,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2025,1,8310.381724598185
+1977,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2025,1,7614.497876088184
+1978,NGLs [note 3],ngls,gb.indigenous_production.ngls,2025,1,626.74263651
+1979,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2025,1,69.141212
+1980,Imports [note 4],import,gb.import.total,2025,1,10445.041051009783
+1981,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2025,1,9753.838011443782
+1982,Feedstocks,feedstocks,gb.import.feedstocks,2025,1,691.2030395659999
+1983,Exports [note 4],export,gb.export.total,2025,1,7267.114371544218
+1984,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2025,1,6727.91
+1985,Feedstocks,feedstocks,gb.export.feedstocks,2025,1,539.2043715442177
+1986,Stock change [note 5],stock_change,gb.stock_change,2025,1,112.9034154760088
+1987,Transfers [note 6],transfers,gb.transfers,2025,1,306.3495867761063
+1988,Total supply,total_supply,gb.total_supply,2025,1,11907.561406315865
+1989,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2025,1,12.329599021708418
+1990,Total demand,total_demand,gb.total_demand,2025,1,11895.231807294156
+1991,Transformation,transformation,gb.transformation.total,2025,1,11895.231807294156
+1992,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2025,1,11895.231807294156
+1993,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2025,1,0.0
+1994,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2025,1,0.0
+1995,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2025,2,7946.760863962831
+1996,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2025,2,7333.2311772128305
+1997,NGLs [note 3],ngls,gb.indigenous_production.ngls,2025,2,583.1461557499999
+1998,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2025,2,30.383530999999998
+1999,Imports [note 4],import,gb.import.total,2025,2,11947.639149323993
+2000,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2025,2,11140.388029059272
+2001,Feedstocks,feedstocks,gb.import.feedstocks,2025,2,807.2511202647221
+2002,Exports [note 4],export,gb.export.total,2025,2,7304.931122693878
+2003,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2025,2,6459.164000000001
+2004,Feedstocks,feedstocks,gb.export.feedstocks,2025,2,845.7671226938776
+2005,Stock change [note 5],stock_change,gb.stock_change,2025,2,-116.50054022079465
+2006,Transfers [note 6],transfers,gb.transfers,2025,2,483.7074689646631
+2007,Total supply,total_supply,gb.total_supply,2025,2,12956.675819336815
+2008,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2025,2,7.30884156103275
+2009,Total demand,total_demand,gb.total_demand,2025,2,12949.366977775782
+2010,Transformation,transformation,gb.transformation.total,2025,2,12949.366977775782
+2011,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2025,2,12949.366977775782
+2012,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2025,2,0.0
+2013,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2025,2,0.0
+2014,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2025,3,7153.932826530102
+2015,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2025,3,6586.763704880102
+2016,NGLs [note 3],ngls,gb.indigenous_production.ngls,2025,3,512.97477565
+2017,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2025,3,54.194345999999996
+2018,Imports [note 4],import,gb.import.total,2025,3,10805.094187353536
+2019,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2025,3,10130.110757270157
+2020,Feedstocks,feedstocks,gb.import.feedstocks,2025,3,674.9834300833797
+2021,Exports [note 4],export,gb.export.total,2025,3,6442.376827804394
+2022,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2025,3,5820.422152731817
+2023,Feedstocks,feedstocks,gb.export.feedstocks,2025,3,621.9546750725775
+2024,Stock change [note 5],stock_change,gb.stock_change,2025,3,250.87153915601544
+2025,Transfers [note 6],transfers,gb.transfers,2025,3,329.31550671145095
+2026,Total supply,total_supply,gb.total_supply,2025,3,12096.837231946713
+2027,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2025,3,22.08142520973888
+2028,Total demand,total_demand,gb.total_demand,2025,3,12074.755806736974
+2029,Transformation,transformation,gb.transformation.total,2025,3,12074.755806736974
+2030,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2025,3,12074.755806736974
+2031,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2025,3,0.0
+2032,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2025,3,0.0
+2033,Indigenous production [note 2],indigenous_production,gb.indigenous_production.total,2025,4,7994.972613981711
+2034,Crude oil,crude_oil,gb.indigenous_production.crude_oil,2025,4,7292.245747866398
+2035,NGLs [note 3],ngls,gb.indigenous_production.ngls,2025,4,630.3095061153125
+2036,Feedstocks,feedstocks,gb.indigenous_production.feedstocks,2025,4,72.41736
+2037,Imports [note 4],import,gb.import.total,2025,4,10286.517014689249
+2038,Crude oil & NGLs,crude_oil_and_ngls,gb.import.crude_oil_and_ngls,2025,4,9468.5512704547
+2039,Feedstocks,feedstocks,gb.import.feedstocks,2025,4,817.9657442345484
+2040,Exports [note 4],export,gb.export.total,2025,4,6468.835437711735
+2041,Crude Oil & NGLs,crude_oil_and_ngls,gb.export.crude_oil_and_ngls,2025,4,6208.313
+2042,Feedstocks,feedstocks,gb.export.feedstocks,2025,4,260.5224377117347
+2043,Stock change [note 5],stock_change,gb.stock_change,2025,4,232.0403934175414
+2044,Transfers [note 6],transfers,gb.transfers,2025,4,25.317063256636146
+2045,Total supply,total_supply,gb.total_supply,2025,4,12070.0116476334
+2046,Statistical difference [note 7],statistical_difference,gb.statistical_difference,2025,4,-12.707247563765122
+2047,Total demand,total_demand,gb.total_demand,2025,4,12082.718895197166
+2048,Transformation,transformation,gb.transformation.total,2025,4,12082.718895197166
+2049,Petroleum refineries,petroleum_refineries,gb.transformation.petroleum_refineries,2025,4,12082.718895197166
+2050,Energy industry use,energy_industry_use,gb.energy_industry_use.total,2025,4,
+2051,Oil & gas extraction,oil_and_gas_extraction,gb.energy_industry_use.oil_and_gas_extraction,2025,4,
