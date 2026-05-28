@@ -1,54 +1,70 @@
 from pathlib import Path
 
-from deltalake import DeltaTable
+import pandas as pd
 
 import petroineos.pipeline as pipeline
 
 
-class FileResponse:
-    def __init__(self, path: Path):
-        self.path = path
-
-    def raise_for_status(self):
-        return None
-
-    def iter_content(self, chunk_size: int):
-        with self.path.open("rb") as source:
-            while chunk := source.read(chunk_size):
-                yield chunk
+SAMPLE_FILE = (
+    Path(__file__).parents[1]
+    / "data/source/energy_trends_quarterly_kt_20260401T100547Z.xlsx"
+)
 
 
-def test_pipeline_upserts_newer_source_version(monkeypatch, tmp_path):
-    repo_root = Path(__file__).parents[1]
-    old_file = (
-        repo_root / "data/source/energy_trends_quarterly_kt_20240925T105645Z.xlsx"
-    )
-    latest_file = (
-        repo_root / "data/source/energy_trends_quarterly_kt_20260401T100547Z.xlsx"
-    )
+class TestParseFileToDf:
+    def test_loads_quarter_sheet_with_source_metadata(self):
+        parsed = pipeline.parse_file_to_df(SAMPLE_FILE)
 
-    monkeypatch.chdir(tmp_path)
-    monkeypatch.setattr(
-        pipeline.requests,
-        "get",
-        lambda url, **kwargs: FileResponse(latest_file),
-    )
+        assert parsed.iloc[0, 0] == "Column1"
+        assert parsed.attrs == {
+            "source_file": str(SAMPLE_FILE),
+            "version": "20260401T100547Z",
+        }
 
-    old_df = pipeline.augment(
-        pipeline.sanitise(pipeline.parse_file_to_df(str(old_file)))
-    )
-    first_metrics = pipeline.upsert_dataframe_to_table(old_df)
-    latest_metrics = pipeline.run_pipeline()
-    rerun_metrics = pipeline.run_pipeline()
 
-    table = DeltaTable("db/quarterly_kt_energy_trends").to_pandas()
+class TestSanitise:
+    def test_returns_expected_clean_shape_and_keys(self):
+        clean = pipeline.sanitise(pipeline.parse_file_to_df(SAMPLE_FILE))
 
-    assert first_metrics["num_target_rows_inserted"] == 1938
-    assert latest_metrics["num_target_rows_inserted"] == 114
-    assert latest_metrics["num_target_rows_updated"] == 1938
-    assert len(table) == 2052
-    assert set(table["version"]) == {"20260401T100547Z"}
-    assert set(table["source_file"]) == {
-        "data/source/energy_trends_quarterly_kt_20260401T100547Z.xlsx"
-    }
-    assert rerun_metrics is None
+        assert len(clean) == 2052
+        assert clean[["year", "quarter", "metric_code"]].iloc[0].to_dict() == {
+            "year": 1999,
+            "quarter": 1,
+            "metric_code": "gb.indigenous_production.total",
+        }
+
+
+class TestAugment:
+    def test_adds_final_output_fields(self):
+        clean = pipeline.sanitise(pipeline.parse_file_to_df(SAMPLE_FILE))
+
+        augmented = pipeline.augment(clean, processed_at="2026-05-28 12:13:14")
+
+        assert augmented.iloc[0].to_dict() == {
+            "source_metric_name": "Indigenous production [note 2]",
+            "metric_name": "indigenous_production",
+            "metric_code": "gb.indigenous_production.total",
+            "value": 34382.56,
+            "year": 1999,
+            "quarter": 1,
+            "start_date": "1999-01-01",
+            "end_date": "1999-03-31",
+            "country": "gb",
+            "created_at": "2026-05-28 12:13:14",
+            "updated_at": "2026-05-28 12:13:14",
+            "version": "20260401T100547Z",
+            "source_file": str(SAMPLE_FILE),
+            "id": "1999-Q1-gb.indigenous_production.total",
+        }
+
+
+class TestWriteOutputCsv:
+    def test_writes_blank_missing_values(self, tmp_path):
+        output_file = tmp_path / "output.csv"
+
+        pipeline.write_output_csv(
+            pd.DataFrame({"metric_code": ["gb.total_supply"], "value": [None]}),
+            output_file,
+        )
+
+        assert output_file.read_text() == "metric_code,value\ngb.total_supply,\n"
